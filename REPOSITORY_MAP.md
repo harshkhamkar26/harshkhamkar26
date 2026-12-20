@@ -1,0 +1,72 @@
+# Repository Map
+
+This index groups the public repositories in this GitHub account by the kind of work they represent. It is a navigation aid, not a claim that every repository is production-ready.
+
+## 1. Applied AI and agentic systems
+
+| Repository | Focus | Current presentation |
+|---|---|---|
+| [PL_agent](https://github.com/harshkhamkar26/PL_agent) | Finance Intelligence Agent; evidence-grounded portfolio analytics and decision support | Public application and API documentation linked in the repository |
+| [vani_ai_assistant](https://github.com/harshkhamkar26/vani_ai_assistant) | Multilingual, context-aware AI communication assistant | Active development / research |
+| [SENTINEL-X](https://github.com/harshkhamkar26/SENTINEL-X) | Agentic SOC architecture, threat investigation, approval-gated response | Architecture and requirements documented; implementation ongoing |
+| [multimodal-deepfake-detection](https://github.com/harshkhamkar26/multimodal-deepfake-detection) | Audio-visual deepfake detection research | Research architecture and evaluation planning |
+
+## 2. Machine learning and explainable AI research
+
+| Repository | Focus | Current presentation |
+|---|---|---|
+| [Hyperparameter-Optimization-XAI](https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI) | Imbalanced tabular classification, optimization, thresholding, SHAP | Research project; associated manuscript submitted / under review |
+| [Student_Performance_XAI](https://github.com/harshkhamkar26/Student_Performance_XAI) | Student outcome modelling and SHAP interpretation | Research project; associated manuscript submitted / under review |
+| [Sports-Analytics-Research](https://github.com/harshkhamkar26/Sports-Analytics-Research) | IPL pressure analysis, win probability, player archetypes and BBL comparison | Research and analytics project |
+
+## 3. Data analytics and business intelligence
+
+| Repository | Focus | Current presentation |
+|---|---|---|
+| [-Data-Analytics-Projects](https://github.com/harshkhamkar26/-Data-Analytics-Projects) | Data preparation, SQL, dashboards and BI | Workspace; public project artifacts are still being organized |
+
+## 4. Full-stack and product engineering
+
+| Repository | Focus | Current presentation |
+|---|---|---|
+| [portfolio](https://github.com/harshkhamkar26/portfolio) | Personal portfolio website | Portfolio source repository |
+| [bistro-cafe-management-system](https://github.com/harshkhamkar26/bistro-cafe-management-system) | Café website, menu, cart and authentication workflows | Web application project |
+| [uai-sports-club-platform](https://github.com/harshkhamkar26/uai-sports-club-platform) | React/Vite sports-management platform scaffold and Express API starter | Scaffold; planned functionality is documented separately |
+| [sports_club_uai](https://github.com/harshkhamkar26/sports_club_uai) | UAI Sports Club digital headquarters and member/admin workflows | Product repository; consult its README for current implementation status |
+| [sports-club-leaderboard](https://github.com/harshkhamkar26/sports-club-leaderboard) | Sports leaderboard / event product | Product repository |
+| [sportsperson-of-the-year-nextjs](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs) | Sportsperson recognition web application | Product repository |
+
+## 5. Learning and problem-solving
+
+| Repository | Focus |
+|---|---|
+| [AI-ML-Learning-Journey](https://github.com/harshkhamkar26/AI-ML-Learning-Journey) | Python, data science and ML learning notes |
+| [LeetCode-Solutions](https://github.com/harshkhamkar26/LeetCode-Solutions) | Data structures, algorithms and interview practice |
+
+## Suggested profile pin order
+
+1. PL_agent — deployed applied-AI product
+2. Hyperparameter-Optimization-XAI — research depth
+3. SENTINEL-X — agentic AI and security direction
+4. Student_Performance_XAI — explainable ML research
+5. vani_ai_assistant — multilingual AI product direction
+6. portfolio — central portfolio website
+
+Pin order is a manual GitHub profile setting and is not changed by this file.
+
+## Maintenance conventions
+
+- Keep each repository README specific to its actual scope.
+- State whether work is implemented, a scaffold, a research proposal, or under review.
+- Include reproducible setup steps and environment requirements where known.
+- Add screenshots, architecture diagrams, and demo links only when they are real and current.
+- Never commit secrets, private company data, or restricted datasets.
+- Avoid fabricated performance metrics, publication venues, or deployment claims.
+
+## Repository cleanup note
+
+The sports-club-leaderboard and sportsperson-of-the-year-nextjs repositories currently expose identical README and some shared root-file hashes. Confirm whether they are intentionally separate products or duplicated copies before renaming, archiving, or consolidating either repository. No destructive cleanup has been performed.
+
+---
+
+Updated as a navigation guide for the Applied Intelligence & Systems Lab portfolio identity.
