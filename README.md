@@ -84,7 +84,7 @@ Worked with HTML, CSS, JavaScript, React, and Python-based machine-learning work
 ## Play the arcade
 
 <p align="center">
-  <a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/">
+  <a href="https://harshkhamkar26.github.io/harshkhamkar26/">
     <img src="https://img.shields.io/badge/▶_PLAY_DATA_DEFENDER-ARCADE_LAB-55f6e6?style=for-the-badge&labelColor=101a2a" alt="Play Data Defender arcade game" />
   </a>
 </p>
