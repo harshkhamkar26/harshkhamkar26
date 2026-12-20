@@ -84,7 +84,15 @@ Worked with HTML, CSS, JavaScript, React, and Python-based machine-learning work
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub contribution and repository statistics" height="165" />
+  <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" alt="Animated snake moving across my GitHub contribution graph" />
+</p>
+
+<p align="center">
+  <sub>A living visualisation of my GitHub contribution activity. The animation refreshes daily.</sub>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub repository statistics" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages on GitHub" height="165" />
 </p>
 
