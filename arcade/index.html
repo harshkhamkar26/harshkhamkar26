@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><meta name="description" content="DATA DEFENDER — a playable arcade game from Harsh Khamkar's Applied Intelligence & Systems Lab.">
+<title>DATA DEFENDER // Arcade Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#080d18;--panel:#101a2a;--line:#24364d;--cyan:#55f6e6;--blue:#63a8ff;--pink:#ff5ca8;--text:#e8f3ff;--muted:#91a7bf;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#16334a 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{width:min(980px,100%)}header{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:16px}.eyebrow{color:var(--cyan);letter-spacing:.2em;font-size:11px}.brand{font-size:clamp(25px,5vw,42px);font-weight:900;letter-spacing:.06em;margin:4px 0}.brand span{color:var(--cyan);text-shadow:0 0 22px #55f6e655}.sub{color:var(--muted);font-size:12px}.back{color:var(--cyan);text-decoration:none;border:1px solid var(--line);padding:9px 12px;border-radius:8px;font-size:11px;white-space:nowrap}
+.panel{border:1px solid var(--line);background:linear-gradient(145deg,#111d2eeb,#0b1321f2);border-radius:16px;box-shadow:0 24px 80px #0008;overflow:hidden}.hud{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}.stat{padding:13px 18px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat label{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em}.stat strong{font-size:22px;color:var(--cyan);font-weight:800}
+.stage{position:relative;padding:14px;background:#070c15}canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#070d19;border:1px solid #1c3045;border-radius:8px;touch-action:none}.overlay{position:absolute;inset:14px;display:flex;align-items:center;justify-content:center;text-align:center;background:#050b15b8;backdrop-filter:blur(4px);border-radius:8px;padding:20px}.overlay.hidden{display:none}.modal{max-width:470px}.modal h2{font-size:clamp(22px,4vw,34px);margin:0 0 8px;color:var(--cyan);letter-spacing:.08em}.modal p{color:#b3c5d9;margin:8px 0 18px;font-size:13px}.btn{border:0;background:var(--cyan);color:#06121a;padding:12px 22px;border-radius:7px;font:900 12px inherit;letter-spacing:.12em;cursor:pointer;box-shadow:0 0 25px #55f6e633}.btn.secondary{background:#18283b;color:var(--text);border:1px solid #35506b;box-shadow:none}.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.footer{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 18px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}.footer b{color:var(--gold)}.help{display:flex;gap:14px;flex-wrap:wrap}.key{color:var(--text);border:1px solid #39516b;border-bottom-width:2px;border-radius:4px;padding:1px 5px}
+.touch{display:none;justify-content:center;gap:9px;padding:12px}.touch button{width:54px;height:42px;border:1px solid #35506b;border-radius:8px;background:#142238;color:var(--cyan);font-size:18px}
+@media(max-width:600px){body{padding:12px}.hud .stat{padding:9px}.stat strong{font-size:17px}.stat label{font-size:8px}.footer{align-items:flex-start;flex-direction:column}.touch{display:flex}header{align-items:flex-start}.back{font-size:9px}}
+</style>
+</head>
+<body><main class="wrap">
+<header><div><div class="eyebrow">HARSH KHAMKAR // APPLIED INTELLIGENCE & SYSTEMS LAB</div><h1 class="brand">DATA <span>DEFENDER</span></h1><div class="sub">ARCADE LAB · SECTOR 07 · DEFEND THE DATA CORE</div></div><a class="back" href="https://github.com/harshkhamkar26">↖ BACK TO GITHUB</a></header>
+<section class="panel" aria-label="Data Defender arcade game">
+<div class="hud"><div class="stat"><label>SCORE</label><strong id="score">00000</strong></div><div class="stat"><label>BEST</label><strong id="best">00000</strong></div><div class="stat"><label>SECTOR</label><strong id="level">01</strong></div><div class="stat"><label>SHIELDS</label><strong id="lives">♥ ♥ ♥</strong></div></div>
+<div class="stage"><canvas id="game" width="960" height="540" aria-label="Space shooter game. Use arrow keys or A and D to move, and space to fire."></canvas>
+<div class="overlay" id="overlay"><div class="modal"><div class="eyebrow">INCOMING THREAT DETECTED</div><h2 id="headline">DEFEND THE CORE</h2><p id="message">Pilot the interceptor. Destroy hostile data drones, collect energy boosts and survive every sector.</p><div class="actions"><button class="btn" id="start">INITIALIZE MISSION</button></div><p>MOVE <span class="key">←</span> <span class="key">→</span> / <span class="key">A</span> <span class="key">D</span> · FIRE <span class="key">SPACE</span></p></div></div></div>
+<div class="touch"><button data-dir="left" aria-label="Move left">◀</button><button data-dir="fire" aria-label="Fire">◎</button><button data-dir="right" aria-label="Move right">▶</button></div>
+<div class="footer"><div class="help"><span><span class="key">← →</span> MOVE</span><span><span class="key">SPACE</span> FIRE</span><span><span class="key">P</span> PAUSE</span></div><div>POWER CELL <b>✦</b> = RAPID FIRE · BUILT FOR THE CURIOUS</div></div>
+</section><p class="sub" style="text-align:center;margin-top:14px">A tiny experiment in focus, reflexes & replayability. High score is saved locally on your device.</p>
+</main>
+<script>
+(()=>{'use strict';
+const canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),$=id=>document.getElementById(id);
+const W=960,H=540;let running=false,paused=false,raf=0,last=0,score=0,lives=3,level=1,spawn=0,fire=0,rapid=0,shake=0,keys={},enemies=[],shots=[],enemyShots=[],drops=[],particles=[],stars=[];
+let best=Number(localStorage.getItem('dataDefenderBest')||0);$('best').textContent=String(best).padStart(5,'0');
+const player={x:W/2,y:H-62,w:42,h:30,speed:440,inv:0};
+for(let i=0;i<100;i++)stars.push({x:Math.random()*W,y:Math.random()*H,z:Math.random()*2+0.5});
+function hud(){$('score').textContent=String(score).padStart(5,'0');$('best').textContent=String(best).padStart(5,'0');$('level').textContent=String(level).padStart(2,'0');$('lives').textContent='♥ '.repeat(lives).trim()||'—'}
+function reset(){score=0;lives=3;level=1;spawn=0;fire=0;rapid=0;enemies=[];shots=[];enemyShots=[];drops=[];particles=[];player.x=W/2;player.inv=1.5;hud()}
+function start(){cancelAnimationFrame(raf);reset();running=true;paused=false;$('overlay').classList.add('hidden');last=performance.now();raf=requestAnimationFrame(loop)}
+function end(){running=false;cancelAnimationFrame(raf);if(score>best){best=score;localStorage.setItem('dataDefenderBest',best)}hud();$('headline').textContent='MISSION TERMINATED';$('message').textContent='Final score: '+score+'. '+(score>=best?'New personal best secured.':'The core is still vulnerable. Try another run and beat your record.');$('start').textContent='REDEPLOY';$('overlay').classList.remove('hidden')}
+function pause(){if(!running)return;paused=!paused;if(paused){$('headline').textContent='MISSION PAUSED';$('message').textContent='Your interceptor is holding position. Resume when ready.';$('start').textContent='RESUME MISSION';$('overlay').classList.remove('hidden')}else{$('overlay').classList.add('hidden');last=performance.now();raf=requestAnimationFrame(loop)}}
+function burst(x,y,color,n=9){for(let i=0;i<n;i++)particles.push({x,y,vx:(Math.random()-.5)*220,vy:(Math.random()-.5)*220,life:.35+Math.random()*.4,color})}
+function fireShot(){shots.push({x:player.x,y:player.y-20,vy:-610})}
+function spawnEnemy(){const tough=Math.random()<Math.min(.12+level*.025,.35);enemies.push({x:35+Math.random()*(W-70),y:-35,w:tough?38:29,h:tough?34:27,hp:tough?2:1,speed:55+level*12+Math.random()*35,phase:Math.random()*6,tough,shot:1.2+Math.random()*2})}
+function update(dt){const move=(keys.ArrowLeft||keys.a?-1:0)+(keys.ArrowRight||keys.d?1:0);player.x=Math.max(28,Math.min(W-28,player.x+move*player.speed*dt));player.inv=Math.max(0,player.inv-dt);rapid=Math.max(0,rapid-dt);fire-=dt;if((keys[' ']||keys.Space)&&fire<=0){fireShot();if(rapid>0){setTimeout(()=>{if(running)fireShot()},75)}fire=rapid>0?.11:.23}
+spawn-=dt;if(spawn<=0){spawnEnemy();spawn=Math.max(.25,1.05-level*.075)}
+for(const e of enemies){e.y+=e.speed*dt;e.x+=Math.sin(e.y*.012+e.phase)*42*dt;e.shot-=dt;if(e.shot<=0&&e.y>0&&Math.random()<.45){enemyShots.push({x:e.x,y:e.y+12,vy:210+level*9});e.shot=2.2+Math.random()*1.7}}
+for(const s of shots)s.y+=s.vy*dt;for(const s of enemyShots)s.y+=s.vy*dt;
+for(const d of drops)d.y+=110*dt;
+for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt}
+for(const s of shots){for(const e of enemies){if(e.hp>0&&Math.abs(s.x-e.x)<e.w*.65&&Math.abs(s.y-e.y)<e.h*.65){s.y=-100;e.hp--;if(e.hp<=0){score+=e.tough?30:10;burst(e.x,e.y,e.tough?'#ff5ca8':'#55f6e6',e.tough?16:9);if(Math.random()<.13)drops.push({x:e.x,y:e.y,type:'rapid'})}else burst(e.x,e.y,'#ffd166',4);hud();break}}}
+for(const e of enemies){if(e.hp>0&&Math.abs(e.x-player.x)<(e.w+player.w)*.42&&Math.abs(e.y-player.y)<(e.h+player.h)*.45){e.hp=0;hit()}}
+for(const s of enemyShots){if(Math.abs(s.x-player.x)<23&&Math.abs(s.y-player.y)<19){s.y=H+20;hit()}}
+for(const d of drops){if(Math.abs(d.x-player.x)<30&&Math.abs(d.y-player.y)<25){d.y=H+30;rapid=8;score+=5;burst(d.x,d.y,'#ffd166',12);hud()}}
+enemies=enemies.filter(e=>e.hp>0&&e.y<H+50);shots=shots.filter(s=>s.y>-20);enemyShots=enemyShots.filter(s=>s.y<H+20);drops=drops.filter(d=>d.y<H+20);particles=particles.filter(p=>p.life>0);
+if(score>=level*180){level++;hud();burst(W/2,90,'#63a8ff',28)}
+if(enemies.some(e=>e.y>H+5)){enemies=enemies.filter(e=>e.y<H+5);hit()}
+}
+function hit(){if(player.inv>0)return;lives--;player.inv=1.4;shake=9;burst(player.x,player.y,'#ff5ca8',18);hud();if(lives<=0)end()}
+function draw(){ctx.fillStyle='#070d19';ctx.fillRect(0,0,W,H);for(const s of stars){s.y+=s.z*.45;if(s.y>H)s.y=0;ctx.fillStyle=s.z>1.8?'#7ceeea':'#29415b';ctx.globalAlpha=.25+s.z*.25;ctx.fillRect(s.x,s.y,s.z,s.z*2)}ctx.globalAlpha=1;
+ctx.strokeStyle='#13243a';ctx.lineWidth=1;for(let x=0;x<W;x+=48){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=0;y<H;y+=48){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+ctx.save();if(shake>0){ctx.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);shake*=.85}
+for(const e of enemies){ctx.save();ctx.translate(e.x,e.y);ctx.shadowBlur=18;ctx.shadowColor=e.tough?'#ff5ca8':'#ff6b6b';ctx.fillStyle=e.tough?'#ff5ca8':'#ff6b6b';ctx.beginPath();ctx.moveTo(0,17);ctx.lineTo(-e.w/2,-12);ctx.lineTo(-8,-5);ctx.lineTo(0,-17);ctx.lineTo(8,-5);ctx.lineTo(e.w/2,-12);ctx.closePath();ctx.fill();ctx.fillStyle='#07101b';ctx.fillRect(-10,-3,6,4);ctx.fillRect(4,-3,6,4);ctx.restore()}
+for(const s of shots){ctx.shadowBlur=14;ctx.shadowColor='#55f6e6';ctx.fillStyle='#a7fff6';ctx.fillRect(s.x-2,s.y-10,4,15)}ctx.shadowBlur=0;
+for(const s of enemyShots){ctx.fillStyle='#ff8a9b';ctx.beginPath();ctx.arc(s.x,s.y,5,0,Math.PI*2);ctx.fill()}
+for(const d of drops){ctx.shadowBlur=18;ctx.shadowColor='#ffd166';ctx.fillStyle='#ffd166';ctx.beginPath();ctx.arc(d.x,d.y,10,0,Math.PI*2);ctx.fill();ctx.fillStyle='#17202c';ctx.font='bold 12px monospace';ctx.textAlign='center';ctx.fillText('✦',d.x,d.y+4)}ctx.shadowBlur=0;
+for(const p of particles){ctx.globalAlpha=Math.max(0,p.life*1.5);ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,3,3)}ctx.globalAlpha=1;
+if(player.inv<=0||Math.floor(player.inv*12)%2===0){ctx.save();ctx.translate(player.x,player.y);ctx.shadowBlur=22;ctx.shadowColor='#55f6e6';ctx.fillStyle='#55f6e6';ctx.beginPath();ctx.moveTo(0,-23);ctx.lineTo(22,17);ctx.lineTo(6,11);ctx.lineTo(0,17);ctx.lineTo(-6,11);ctx.lineTo(-22,17);ctx.closePath();ctx.fill();ctx.fillStyle='#e8ffff';ctx.fillRect(-3,-7,6,14);ctx.restore()}ctx.restore();
+ctx.fillStyle='#91a7bf';ctx.font='12px monospace';ctx.textAlign='left';ctx.fillText('THREAT LEVEL '+String(level).padStart(2,'0'),18,25);if(rapid>0){ctx.fillStyle='#ffd166';ctx.fillText('RAPID FIRE '+rapid.toFixed(1)+'s',W-155,25)}}
+function loop(now){if(!running||paused)return;const dt=Math.min((now-last)/1000,.035);last=now;update(dt);draw();if(running)raf=requestAnimationFrame(loop)}
+function key(e,down){if(['ArrowLeft','ArrowRight',' ','ArrowUp','ArrowDown'].includes(e.key))e.preventDefault();keys[e.key]=down;if(down&&e.key.toLowerCase()==='p')pause()}
+window.addEventListener('keydown',e=>key(e,true));window.addEventListener('keyup',e=>key(e,false));window.addEventListener('blur',()=>{keys={};if(running&&!paused)pause()});
+$('start').addEventListener('click',()=>{if(running&&paused){paused=false;$('overlay').classList.add('hidden');last=performance.now();raf=requestAnimationFrame(loop)}else start()});
+document.querySelectorAll('[data-dir]').forEach(b=>{const dir=b.dataset.dir,down=e=>{e.preventDefault();keys[dir==='left'?'ArrowLeft':dir==='right'?'ArrowRight':' ']=true},up=e=>{e.preventDefault();keys[dir==='left'?'ArrowLeft':dir==='right'?'ArrowRight':' ']=false};b.addEventListener('pointerdown',down);['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,up))});
+draw();hud();
+})();
+</script></body></html>
