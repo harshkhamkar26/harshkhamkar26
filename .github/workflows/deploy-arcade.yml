@@ -1,9 +1,10 @@
-name: Deploy Data Defender Arcade
+name: Deploy AI Systems Lab to GitHub Pages
 on:
   push:
     branches: [main]
     paths:
       - 'arcade/**'
+      - 'site/**'
       - '.github/workflows/deploy-arcade.yml'
   workflow_dispatch:
 permissions:
@@ -20,16 +21,19 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload arcade site
+      - name: Assemble Pages site
+        run: |
+          mkdir -p site/arcade
+          cp arcade/index.html site/arcade/index.html
+      - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './arcade'
+          path: './site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
