@@ -41,14 +41,14 @@ Browse the complete categorized repository index, including project scope, curre
 | Project | Research focus | Link |
 |---|---|---|
 | **Explainable Hyperparameter Optimization** | Imbalanced tabular classification, Optuna-based optimization, threshold selection, robustness, and SHAP explanation stability. | [Repository](https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI) |
-| **Student Performance XAI** | Student outcome modelling and SHAP-based interpretation. The repository documentation is being aligned with the latest target-definition and leakage-control experiments. | [Repository](https://github.com/harshkhamkar26/Student_Performance_XAI) |
+| **Student Performance XAI** | Student outcome modelling using a G3-derived dropout-risk target, with G1/G2/G3 excluded from model inputs and SHAP-based interpretation. | [Repository](https://github.com/harshkhamkar26/Student_Performance_XAI) |
 | **Multimodal Deepfake Detection** | Audio-visual evidence fusion, temporal analysis, modality reliability, and cross-manipulation evaluation. | [Repository](https://github.com/harshkhamkar26/multimodal-deepfake-detection) |
 
 ### 03 — Data, analytics & sports technology
 
 | Project | Focus | Link |
 |---|---|---|
-| **Sports Analytics Research** | Data-driven analysis and research around sports performance. | [Repository](https://github.com/harshkhamkar26/Sports-Analytics-Research) |
+| **Sports Analytics Research** | IPL match-pressure modelling, win-probability analysis, player archetypes, and cross-league evaluation. | [Repository](https://github.com/harshkhamkar26/Sports-Analytics-Research) |
 | **UAI Sports Club Platform** | Sports-club digital platform and student-facing workflows. | [Repository](https://github.com/harshkhamkar26/uai-sports-club-platform) |
 | **Sports Club Leaderboard** | Leaderboard and sports-event platform. | [Repository](https://github.com/harshkhamkar26/sports-club-leaderboard) |
 | **Sportsperson of the Year** | Web experience for sports recognition. | [Repository](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs) |
