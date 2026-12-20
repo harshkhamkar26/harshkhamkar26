@@ -2,6 +2,12 @@
 
 This index groups the public repositories in this GitHub account by the kind of work they represent. It is a navigation aid, not a claim that every repository is production-ready.
 
+## 0. Profile and portfolio identity
+
+| Repository | Focus | Current presentation |
+|---|---|---|
+| [harshkhamkar26](https://github.com/harshkhamkar26/harshkhamkar26) | GitHub profile README and repository navigation | Main professional profile and repository index |
+
 ## 1. Applied AI and agentic systems
 
 | Repository | Focus | Current presentation |
