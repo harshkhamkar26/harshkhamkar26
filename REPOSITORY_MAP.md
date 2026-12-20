@@ -38,7 +38,7 @@ This index groups the public repositories in this GitHub account by the kind of 
 | [portfolio](https://github.com/harshkhamkar26/portfolio) | Personal portfolio website | Portfolio source repository |
 | [bistro-cafe-management-system](https://github.com/harshkhamkar26/bistro-cafe-management-system) | Café website, menu, cart and authentication workflows | Web application project |
 | [uai-sports-club-platform](https://github.com/harshkhamkar26/uai-sports-club-platform) | React/Vite sports-management platform scaffold and Express API starter | Scaffold; planned functionality is documented separately |
-| [sports_club_uai](https://github.com/harshkhamkar26/sports_club_uai) | UAI Sports Club digital headquarters and member/admin workflows | Product repository; consult its README for current implementation status |
+| [sports_club_uai](https://github.com/harshkhamkar26/sports_club_uai) | UAI Sports Club digital headquarters, member services, alumni and Olympics hub | Phase 1 research, sitemap, user journeys, data model and sign-off questions documented; implementation phases remain ahead |
 | [sports-club-leaderboard](https://github.com/harshkhamkar26/sports-club-leaderboard) | Intended sports leaderboard / event product | README currently matches the Sportsperson of the Year repository; scope needs confirmation |
 | [sportsperson-of-the-year-nextjs](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs) | Sportsperson recognition web application | Product repository |
 
