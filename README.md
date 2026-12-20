@@ -81,6 +81,17 @@ Worked with HTML, CSS, JavaScript, React, and Python-based machine-learning work
 
 > Tools and technologies listed here reflect areas I have worked with or explored; proficiency varies by tool and project.
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub contribution and repository statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages on GitHub" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harshkhamkar26&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
 ## Leadership & beyond engineering
 
 - Sports Club President at Universal AI University.
