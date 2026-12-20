@@ -140,31 +140,27 @@ I distinguish a research direction from an implemented system, and a submitted m
 
 <div align="center">
 
-<!-- Dynamic GitHub account and repository statistics -->
+<!-- Account-wide repository statistics; not a substitute for the contribution calendar -->
 <a href="https://github.com/harshkhamkar26">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Live GitHub statistics: stars, commits, pull requests and issues" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub account and repository statistics" />
 </a>
 <a href="https://github.com/harshkhamkar26">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Live most-used language breakdown" />
-</a>
-
-<br/>
-
-<!-- Dynamic contribution totals and streaks -->
-<img width="72%" src="https://streak-stats.demolab.com?user=harshkhamkar26&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Live contribution total, current streak and longest streak" />
-
-<br/>
-
-<!-- Dynamic contribution activity graph -->
-<a href="https://github.com/harshkhamkar26">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshkhamkar26&theme=tokyo-night&hide_border=true&area=true" alt="Live GitHub contribution activity graph" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most-used languages across public repositories" />
 </a>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+### CONTRIBUTION CALENDAR · LIVE FROM GITHUB
 
-<sub>Live widgets read your public GitHub activity and refresh independently. Contribution totals follow GitHub's contribution rules and may differ between widgets because each service uses a different calculation window and data scope.</sub>
+<a href="https://github.com/harshkhamkar26">
+  <img width="98%" src="https://github.com/users/harshkhamkar26/contributions" alt="Official GitHub contribution calendar for the latest rolling year — open GitHub profile for the exact live total and date range" />
+</a>
+
+<sub>This calendar is served by GitHub itself, so its rolling-year window and contribution counts follow the same source as your profile. Open the calendar/profile to see GitHub's exact live total. No third-party streak total or manually typed contribution count is shown here.</sub>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake generated from the GitHub contribution calendar" />
 
 </div>
 
