@@ -81,6 +81,16 @@ Worked with HTML, CSS, JavaScript, React, and Python-based machine-learning work
 
 > Tools and technologies listed here reflect areas I have worked with or explored; proficiency varies by tool and project.
 
+## Play the arcade
+
+<p align="center">
+  <a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/">
+    <img src="https://img.shields.io/badge/▶_PLAY_DATA_DEFENDER-ARCADE_LAB-55f6e6?style=for-the-badge&labelColor=101a2a" alt="Play Data Defender arcade game" />
+  </a>
+</p>
+
+**DATA DEFENDER** — pilot an interceptor, take down hostile data drones, collect rapid-fire power cells, and survive escalating sectors. Keyboard and mobile touch controls · local high-score tracking.
+
 ## GitHub activity
 
 <p align="center">
