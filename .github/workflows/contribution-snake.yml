@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# Serialize writes to the shared output branch. Rapid profile edits must not race.
+concurrency:
+  group: contribution-snake-${{ github.repository }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
