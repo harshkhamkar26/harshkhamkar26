@@ -22,6 +22,10 @@ My engineering interests:
 
 I distinguish implemented capabilities from ongoing research and future hypotheses. Research ideas are not presented as validated results.
 
+## Repository map
+
+Browse the complete categorized repository index, including project scope, current status, and suggested profile pin order: [REPOSITORY_MAP.md](./REPOSITORY_MAP.md).
+
 ## Selected work
 
 ### 01 — Agentic AI & decision-support systems
