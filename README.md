@@ -167,7 +167,7 @@ No paper is represented as accepted or published unless that status is confirmed
 **B.Tech Data Science — Universal AI University**  
 Third year · Semester 6 · Expected graduation: 2028
 
-## / 06 — INTERACTIVE CORNER
+## / 05 — INTERACTIVE CORNER
 
 Not everything here is a static profile.
 
