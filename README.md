@@ -167,34 +167,6 @@ No paper is represented as accepted or published unless that status is confirmed
 **B.Tech Data Science — Universal AI University**  
 Third year · Semester 6 · Expected graduation: 2028
 
-## / 05 — LIVE SIGNALS## / 05 — LIVE SIGNALS
-
-<div align="center">
-
-<!-- Account-wide repository statistics; not a substitute for the contribution calendar -->
-<a href="https://github.com/harshkhamkar26">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub account and repository statistics" />
-</a>
-<a href="https://github.com/harshkhamkar26">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most-used languages across public repositories" />
-</a>
-
-<br/>
-
-### CONTRIBUTION CALENDAR · LIVE FROM GITHUB
-
-<a href="https://github.com/harshkhamkar26">
-  <img width="98%" src="https://github.com/users/harshkhamkar26/contributions" alt="Official GitHub contribution calendar for the latest rolling year — open GitHub profile for the exact live total and date range" />
-</a>
-
-<sub>This calendar is served by GitHub itself, so its rolling-year window and contribution counts follow the same source as your profile. Open the calendar/profile to see GitHub's exact live total. No third-party streak total or manually typed contribution count is shown here.</sub>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake generated from the GitHub contribution calendar" />
-
-</div>
-
 ## / 06 — INTERACTIVE CORNER
 
 Not everything here is a static profile.
