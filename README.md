@@ -1,137 +1,76 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/lab-hero.svg" alt="Harsh Khamkar — AI Systems Lab" width="100%" />
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/fieldbook-hero.svg" width="100%" alt="Harsh Khamkar — Systems Fieldbook" />
 
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/"><img src="https://img.shields.io/badge/OPEN_THE_SYSTEMS_LAB-55F6E6?style=for-the-badge&labelColor=0B1421" alt="Open AI Systems Lab" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/"><img src="https://img.shields.io/badge/$_LAUNCH_TERMINAL-INTERACTIVE-55F6E6?style=for-the-badge&labelColor=0B1421" alt="Launch interactive terminal" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/"><img src="https://img.shields.io/badge/▶_PLAY_DATA_DEFENDER-ARCADE-C5F467?style=for-the-badge&labelColor=0B1421" alt="Play Data Defender" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/"><img src="https://img.shields.io/badge/ENTER_THE_SYSTEMS_FIELDBOOK-OPEN-171914?style=for-the-badge&labelColor=D7F36A" alt="Enter Systems Fieldbook" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/"><img src="https://img.shields.io/badge/OPEN_COMMAND_LINE-171914?style=for-the-badge&labelColor=FF694A" alt="Open command line" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/"><img src="https://img.shields.io/badge/PLAY_DATA_DEFENDER-171914?style=for-the-badge&labelColor=D7F36A" alt="Play Data Defender" /></a>
 
-**Data Science · AI/ML · Agentic Systems · Trustworthy ML**
+**Data Science / AI & ML / Agentic Systems / Research**
 
-*I build and study systems that turn data, models and ideas into useful software.*
+*I build systems, test ideas and try to make the reasoning visible.*
 
 </div>
 
 ---
 
-### SYSTEM STATUS
+## FIELD NOTES
 
-**Harsh Khamkar** · B.Tech Data Science, Universal AI University · Class of 2028
+Harsh Khamkar · B.Tech Data Science · Universal AI University · 2028
 
-Currently exploring agentic AI, explainable machine learning, multimodal systems and analytics engineering. Interested in real problems, reproducible experiments and engineering that can be evaluated.
+I work across data science, machine learning and software engineering. Current interests include agentic systems, explainability, multimodal learning and analytics products.
 
-<div align="center">
+**Start exploring:** [Interactive system map](https://harshkhamkar26.github.io/harshkhamkar26/#map) · [Command terminal](https://harshkhamkar26.github.io/harshkhamkar26/terminal/) · [Project repositories](https://github.com/harshkhamkar26?tab=repositories)
 
-| <a href="#projects--the-universe">PROJECTS</a> | <a href="#research-lab">RESEARCH</a> | <a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/">TERMINAL</a> | <a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/">ARCADE</a> |
-|:---:|:---:|:---:|:---:|
-
-</div>
-
-## PROJECTS — THE UNIVERSE
+## PROJECT SIGNALS
 
 <div align="center">
-<a href="https://github.com/harshkhamkar26/SENTINEL-X"><img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-agents.svg" width="32%" alt="Agentic AI systems diagram" /></a>
-<a href="https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI"><img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-ml.svg" width="32%" alt="Trustworthy machine learning visualization" /></a>
-<a href="https://github.com/harshkhamkar26/Sports-Analytics-Research"><img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-data.svg" width="32%" alt="Data intelligence visualization" /></a>
+<a href="https://github.com/harshkhamkar26/SENTINEL-X"><img src="https://img.shields.io/badge/01-SENTINEL--X-171914?style=for-the-badge&labelColor=D7F36A" alt="Sentinel-X"/></a>
+<a href="https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI"><img src="https://img.shields.io/badge/02-EXPLAINABLE_HPO-171914?style=for-the-badge&labelColor=D7F36A" alt="Explainable HPO"/></a>
+<a href="https://github.com/harshkhamkar26/vani_ai_assistant"><img src="https://img.shields.io/badge/03-VANI_AI-171914?style=for-the-badge&labelColor=D7F36A" alt="Vani AI"/></a>
+<a href="https://github.com/harshkhamkar26/Student_Performance_XAI"><img src="https://img.shields.io/badge/04-STUDENT_XAI-171914?style=for-the-badge&labelColor=D7F36A" alt="Student Performance XAI"/></a>
+<a href="https://github.com/harshkhamkar26/Sports-Analytics-Research"><img src="https://img.shields.io/badge/05-SPORTS_ANALYTICS-171914?style=for-the-badge&labelColor=D7F36A" alt="Sports Analytics"/></a>
 </div>
 
-<details>
-<summary><b>01. Agentic AI & autonomous systems</b> — evidence, orchestration, controlled action</summary>
+[Explore all projects and the research desk →](https://harshkhamkar26.github.io/harshkhamkar26/#map)
 
-- **SENTINEL-X** — Agentic SOC assessment, security-event analysis, threat detection and controlled response. Current project implementation. [Repository](https://github.com/harshkhamkar26/SENTINEL-X)
-- **Finance Intelligence Agent** — evidence-grounded portfolio analytics and decision support. [Repository](https://github.com/harshkhamkar26/PL_agent) · [Live app](https://finance-intelligence-agent.vercel.app) · [API docs](https://finance-intelligence-agent.vercel.app/docs)
-- **Vani AI Assistant** — multilingual contextual communication assistant across web and companion surfaces. [Repository](https://github.com/harshkhamkar26/vani_ai_assistant) · [Web app](https://vani-ai-companion.vercel.app/)
+## RESEARCH STATUS
 
-</details>
+| Work | Status |
+|---|---|
+| Student Performance XAI | SUBMITTED · manuscript under review |
+| Explainable Hyperparameter Optimization | IN IMPLEMENTATION |
+| SENTINEL-X | IN IMPLEMENTATION |
+| Agentic AI Autonomous SOC | PROPOSED |
+| Multimodal Deepfake Detection | IN IMPLEMENTATION |
 
-<details>
-<summary><b>02. Explainable & trustworthy machine learning</b> — interpretability, optimization, robustness</summary>
-
-- **Explainable Hyperparameter Optimization** — imbalance-aware tabular classification, optimization, threshold selection and SHAP stability. [Repository](https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI)
-- **Student Performance XAI** — leakage-aware student outcome prediction with SHAP interpretation. [Repository](https://github.com/harshkhamkar26/Student_Performance_XAI)
-
-</details>
-
-<details>
-<summary><b>03. Multimodal AI</b> — audio-visual evidence and temporal reasoning</summary>
-
-- **Multimodal Deepfake Detection** — reliability-aware audio-visual fusion, temporal analysis and cross-manipulation evaluation. [Repository](https://github.com/harshkhamkar26/multimodal-deepfake-detection)
-
-</details>
-
-<details>
-<summary><b>04. Data science & analytics</b> — measurable signals and decisions</summary>
-
-- **Sports Analytics Research** — pressure-based IPL performance analysis, win-probability modelling and player archetypes. [Repository](https://github.com/harshkhamkar26/Sports-Analytics-Research)
-- **Data Analytics Projects** — data cleaning, SQL, BI dashboards and visualization. [Repository](https://github.com/harshkhamkar26/-Data-Analytics-Projects)
-
-</details>
-
-<details>
-<summary><b>05. Software engineering & product development</b> — applications and platforms</summary>
-
-- **UAI Sports Club Platform** — React/TypeScript sports management scaffold; sample UI data, with core backend features planned. [Repository](https://github.com/harshkhamkar26/uai-sports-club-platform)
-- **Bistro Café Management** — café menu, cart, authentication and order workflows. [Repository](https://github.com/harshkhamkar26/bistro-cafe-management-system)
-- **Sportsperson of the Year** — Next.js application. [Repository](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs)
-- **LeetCode Solutions** — algorithm and problem-solving practice. [Repository](https://github.com/harshkhamkar26/LeetCode-Solutions)
-
-</details>
-
-[Full categorized repository map →](./REPOSITORY_MAP.md)
-
-## RESEARCH LAB
-
-| Research item | Status | Focus |
-|---|---|---|
-| Student Performance XAI | SUBMITTED | Manuscript submitted and under review. |
-| Explainable Hyperparameter Optimization | IN IMPLEMENTATION | Imbalance-aware optimization, thresholding and explanation stability. |
-| SENTINEL-X | IN IMPLEMENTATION | Agentic SOC platform and evidence-backed security workflows. |
-| Agentic AI Autonomous SOC | PROPOSED | Evidence-grounded investigation, independent policy enforcement and auditable response. |
-| Multimodal Deepfake Detection | IN IMPLEMENTATION | Reliability-aware temporal fusion and cross-manipulation evaluation. |
-
-<details>
-<summary><b>Research principles</b> — what counts as evidence in this lab?</summary>
-
-- Separate implemented capabilities from proposed directions.
-- Track data provenance, leakage risks and evaluation scope.
-- Report limitations alongside results.
-- Prefer reproducibility and meaningful baselines over unsupported performance claims.
-
-</details>
-
-## TECHNICAL MAP
+## TOOLKIT
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,tensorflow,pytorch,react,git,github,vscode&theme=dark" alt="Languages and tools" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,tensorflow,pytorch,react,git,github,vscode&theme=dark" alt="Technical toolkit" />
 </div>
 
-**Data & analytics:** Pandas · NumPy · SQL · Excel · Power BI · Zoho Analytics · Jupyter
-
-**ML & research:** scikit-learn · TensorFlow · SHAP · Optuna · model evaluation · explainable AI
-
-**Engineering:** React · APIs · Git · GitHub · testing · documentation
+Python · SQL · Pandas · NumPy · scikit-learn · TensorFlow · SHAP · Excel · Power BI · Zoho Analytics · React · Git
 
 ## OFF-TERMINAL
 
-Business Analyst Intern — Choice India (May–July 2026) · Technology & Innovation Intern — One Globe Buildcon LLP (April–July 2025).
+Business Analyst Intern — Choice India · Technology & Innovation Intern — One Globe Buildcon LLP
 
 Sports Club President · University football vice-captain · National-level basketball participation.
 
-## ACTIVITY TELEMETRY
+## ACTIVITY
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
-<a href="https://github.com/harshkhamkar26?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" /></a>
-<a href="https://github.com/harshkhamkar26?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=transparent" alt="Top languages" /></a>
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+<a href="https://github.com/harshkhamkar26"><img height="160" src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" /></a>
+<a href="https://github.com/harshkhamkar26"><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=transparent" alt="Top languages" /></a>
 <img src="https://streak-stats.demolab.com?user=harshkhamkar26&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 <div align="center">
 
-[**▶ PLAY DATA DEFENDER — ARCADE EASTER EGG**](https://harshkhamkar26.github.io/harshkhamkar26/arcade/)
-
-[Portfolio](https://portfolio-tau-ebon-86.vercel.app/#depot) · [LinkedIn](https://www.linkedin.com/in/harshkhamkar-b4a54a32a/) · [Email](mailto:harshkhamkar26@gmail.com)
+[Portfolio](https://portfolio-tau-ebon-86.vercel.app/#depot) · [LinkedIn](https://www.linkedin.com/in/harshkhamkar-b4a54a32a/) · [Contact](mailto:harshkhamkar26@gmail.com)
 
 </div>
 
-<sub>Build carefully. Measure honestly. Ship useful things.</sub>
+<sub>Observe closely. Build deliberately. Publish honestly.</sub>
