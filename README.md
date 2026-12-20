@@ -140,22 +140,31 @@ I distinguish a research direction from an implemented system, and a submitted m
 
 <div align="center">
 
-| 17 | 349 | 2 | 0 |
-|:---:|:---:|:---:|:---:|
-| **Stars earned** | **Public commits** | **Pull requests** | **Issues opened** |
-| Across 17 public repositories | Trailing 12 months | Authored PRs | Authored issues |
+<!-- Dynamic GitHub account and repository statistics -->
+<a href="https://github.com/harshkhamkar26">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=harshkhamkar26&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Live GitHub statistics: stars, commits, pull requests and issues" />
+</a>
+<a href="https://github.com/harshkhamkar26">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Live most-used language breakdown" />
+</a>
 
-<sub>GitHub API snapshot checked 20 Dec 2026. Commit count covers the 17 public repositories returned for this account and commits authored by this GitHub user between 20 Dec 2025 and 20 Dec 2026. Private-repository and organization-only activity may not be included.</sub>
+<br/>
+
+<!-- Dynamic contribution totals and streaks -->
+<img width="72%" src="https://streak-stats.demolab.com?user=harshkhamkar26&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Live contribution total, current streak and longest streak" />
+
+<br/>
+
+<!-- Dynamic contribution activity graph -->
+<a href="https://github.com/harshkhamkar26">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshkhamkar26&theme=tokyo-night&hide_border=true&area=true" alt="Live GitHub contribution activity graph" />
+</a>
 
 <br/>
 
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
 
-<br/>
-
-<a href="https://github.com/harshkhamkar26"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26&layout=compact&hide_border=true&theme=transparent" alt="Most used languages across public repositories" /></a>
-
-<sub>Language distribution is calculated from public repository code size; it is not a measure of time spent coding.</sub>
+<sub>Live widgets read your public GitHub activity and refresh independently. Contribution totals follow GitHub's contribution rules and may differ between widgets because each service uses a different calculation window and data scope.</sub>
 
 </div>
 
