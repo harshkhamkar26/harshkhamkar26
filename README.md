@@ -22,7 +22,7 @@ Currently exploring agentic AI, explainable machine learning, multimodal systems
 
 <div align="center">
 
-| <a href="#projects">PROJECTS</a> | <a href="#research">RESEARCH</a> | <a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/">TERMINAL</a> | <a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/">ARCADE</a> |
+| <a href="#projects--the-universe">PROJECTS</a> | <a href="#research-lab">RESEARCH</a> | <a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/">TERMINAL</a> | <a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/">ARCADE</a> |
 |:---:|:---:|:---:|:---:|
 
 </div>
