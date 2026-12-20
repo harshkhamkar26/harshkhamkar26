@@ -19,83 +19,103 @@
 
 ## / 00 — FIELD PROFILE
 
-I'm **Harsh Khamkar**, a B.Tech Data Science student at Universal AI University (2028). My work sits across machine learning, data analytics and software engineering. I enjoy taking a problem from raw data and research question to an experiment, an explainable result and a working interface.
+I'm **Harsh Khamkar**, a **third-year B.Tech Data Science student (Semester 6)** at Universal AI University, graduating in **2028**. I work across applied AI, machine learning research, data analytics and software engineering—with a focus on building systems that can be tested, inspected and explained.
 
-**What I care about:** reliable evaluation, explainability, evidence-grounded AI, useful products and honest engineering.
+**Current direction:** AI/ML engineering and data science, with active work in trustworthy ML, agentic systems, multimodal research and evidence-grounded AI products.
 
-<details>
-<summary><b>Current areas of exploration</b></summary>
+**Working principles:** reproducible experiments · leakage-aware evaluation · explainability · human approval for consequential actions · honest implementation status.
 
-- **Trustworthy ML:** model evaluation, imbalanced learning, hyperparameter optimization, explainability and stability.
-- **Agentic systems:** tool-using workflows, evidence-grounded investigation, human approval and policy-aware actions.
-- **Applied AI products:** multilingual assistants, finance intelligence and workflow automation.
-- **Data intelligence:** SQL, data preparation, business intelligence and sports analytics.
+### Current focus
 
-</details>
+- **Finance Intelligence Agent:** public application and API for evidence-grounded portfolio analytics; assessment project developed for PL Capital.
+- **Vani AI:** multi-surface communication assistant; local backend and client capabilities are implemented and tested, while live cloud-model generation still requires provider configuration.
+- **Trustworthy ML research:** finishing experimental analysis and manuscript development for explainable hyperparameter optimization.
+- **Multimodal deepfake detection:** dataset verification and restart-safe preprocessing pilot before baseline training.
+- **SENTINEL-X:** requirements, architecture, threat model and implementation roadmap established; engineering phases remain ahead.
 
 ## / 01 — SELECTED BUILDS
 
-A quick look at the systems and research projects I spend time on. The status labels distinguish implementation from research direction.
+The status labels below reflect the current repository documentation—not proposed end-state features.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/agentic-systems.svg" width="100%" alt="Agentic systems visual" />
-### SENTINEL-X
-Agentic security operations work: threat investigation, evidence-grounded analysis and controlled response workflows.
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-data.svg" width="100%" alt="Finance intelligence system visual" />
+### FINANCE INTELLIGENCE AGENT
+Evidence-grounded portfolio analytics and decision support: natural-language queries, validated SQL, financial entity resolution, result checks and audit evidence. Developed for the PL Capital AI engineering assessment.
 
-**Status:** In implementation
+**Status:** Public application deployed · source and tests documented
 
-[Repository ↗](https://github.com/harshkhamkar26/SENTINEL-X)
+[Live app ↗](https://finance-intelligence-agent.vercel.app) · [API docs ↗](https://finance-intelligence-agent.vercel.app/docs) · [Repository ↗](https://github.com/harshkhamkar26/PL_agent)
 </td>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/trustworthy-ml.svg" width="100%" alt="Trustworthy machine learning visual" />
-### Explainable HPO
-Imbalanced tabular classification using SMOTENC, hyperparameter optimization, threshold analysis, SHAP and stability checks.
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-agents.svg" width="100%" alt="Vani AI communication assistant visual" />
+### VANI AI
+Cross-platform communication assistant spanning Web Studio, browser extension, Android keyboard, Windows companion and iOS keyboard workspaces, backed by a shared FastAPI service.
 
-**Status:** In implementation
+**Status:** Core backend and web/extension implementations tested; live LLM provider and device-level platform QA remain configuration/testing dependencies.
+
+[Web companion ↗](https://vani-ai-companion.vercel.app) · [Repository ↗](https://github.com/harshkhamkar26/vani_ai_assistant)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/trustworthy-ml.svg" width="100%" alt="Explainable hyperparameter optimization visual" />
+### EXPLAINABLE HYPERPARAMETER OPTIMIZATION
+Imbalanced Bank Marketing classification research covering class weighting, SMOTENC, Optuna single- and multi-objective HPO, threshold optimization, repeated-seed robustness and SHAP explanation stability.
+
+**Status:** 12-stage notebook workflow documented; manuscript development
 
 [Repository ↗](https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI)
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-ml.svg" width="100%" alt="Machine learning visual" />
-### Student Performance XAI
-Leakage-aware student outcome prediction with Random Forest, SVM, Logistic Regression and SHAP explanations.
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-ml.svg" width="100%" alt="Student performance explainable ML visual" />
+### STUDENT PERFORMANCE XAI
+Leakage-aware student outcome modelling using UCI Mathematics and Portuguese cohorts, Random Forest, SVM, Logistic Regression and SHAP. Final-grade leakage is excluded from model inputs.
 
-**Status:** Manuscript submitted / under review
+**Status:** Associated manuscript submitted and under review
 
 [Repository ↗](https://github.com/harshkhamkar26/Student_Performance_XAI)
 </td>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-agents.svg" width="100%" alt="AI agents visual" />
-### Vani AI
-Multilingual, context-aware AI assistant work across conversational and companion experiences.
-
-**Status:** Active development
-
-[Repository ↗](https://github.com/harshkhamkar26/vani_ai_assistant)
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/data-intelligence.svg" width="100%" alt="Data intelligence visual" />
-### Sports Analytics Research
-IPL pressure analysis, win-probability exploration, player archetypes and comparative cricket analytics.
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/data-intelligence.svg" width="100%" alt="Sports analytics visual" />
+### PRESSURE-BASED IPL PERFORMANCE ANALYTICS
+Ball-by-ball pressure index, calibrated win-probability modelling, clutch repeatability, player archetypes, pace/spin analysis, momentum checks and IPL-to-BBL generalization.
 
-**Status:** Research project
+**Status:** End-to-end research pipeline, analysis and evaluation artifacts in repository
 
 [Repository ↗](https://github.com/harshkhamkar26/Sports-Analytics-Research)
 </td>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-data.svg" width="100%" alt="Data systems visual" />
-### PL Agent
-Evidence-grounded portfolio analytics and decision-support agent developed as an applied AI system.
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/agentic-systems.svg" width="100%" alt="Sentinel X security systems visual" />
+### SENTINEL-X
+Agentic SOC platform design for security-event ingestion, detection/correlation, evidence-backed investigations, approval-gated response and auditability.
 
-**Status:** Application project
+**Status:** Phase 0 — requirements, architecture, UML, threat model and dataset planning. Core platform implementation is not yet complete.
 
-[Repository ↗](https://github.com/harshkhamkar26/PL_agent)
+[Repository ↗](https://github.com/harshkhamkar26/SENTINEL-X)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/cluster-ml.svg" width="100%" alt="Multimodal deepfake detection visual" />
+### MULTIMODAL DEEPFAKE DETECTION
+Research architecture for audio-visual temporal fusion, modality reliability, disagreement analysis and cross-manipulation evaluation using LAV-DF.
+
+**Status:** M1 — dataset verification and preprocessing pilot; baseline training is the next milestone.
+
+[Repository ↗](https://github.com/harshkhamkar26/multimodal-deepfake-detection)
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/fieldbook-hero.svg" width="100%" alt="Cafe Bistro software product visual" />
+### BISTRO CAFÉ
+Responsive café management and ordering experience with menu browsing, cart interactions, authentication endpoints and MongoDB/Mongoose persistence with a local fallback.
+
+**Status:** Full-stack project
+
+[Repository ↗](https://github.com/harshkhamkar26/bistro-cafe-management-system)
 </td>
 </tr>
 </table>
@@ -108,17 +128,17 @@ Evidence-grounded portfolio analytics and decision-support agent developed as an
 
 ## / 02 — RESEARCH DESK
 
-| Research / investigation | Current state |
+| Research track | Evidence-backed status |
 |---|---|
-| SHAP-based Student Performance Prediction | Manuscript submitted; under review |
-| Explainable Hyperparameter Optimization for Imbalanced Tabular Classification | Implementation and manuscript development |
-| SENTINEL-X | Architecture and implementation evolving |
-| Agentic AI Autonomous SOC | Research direction / proposed |
-| Multimodal Deepfake Detection | Implementation and evaluation work |
+| SHAP-Based Explainable Student Performance Prediction | Manuscript submitted; under review |
+| Explainable HPO for Imbalanced Tabular Classification | Experimental workflow documented; manuscript development |
+| Multimodal Audio-Visual Deepfake Detection | LAV-DF verification and preprocessing pilot; no final model claims |
+| Agentic AI Autonomous SOC / SENTINEL-X | Requirements and architecture baseline; implementation roadmap |
+| Pressure-Based IPL Performance Analytics | Research pipeline, model comparisons and cross-league evaluation documented |
 
-I distinguish a research direction from an implemented system, and a submitted manuscript from an accepted publication.
+No paper is represented as accepted or published unless that status is confirmed. No proposed architecture is described as a finished implementation.
 
-## / 03 — ENGINEERING TOOLKIT
+## / 03 — ENGINEERING TOOLKIT## / 03 — ENGINEERING TOOLKIT
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nodejs,mysql,mongodb,tensorflow,pytorch,git,github,vscode&theme=dark" alt="Programming and engineering tools" />
@@ -130,13 +150,24 @@ I distinguish a research direction from an implemented system, and a submitted m
 
 ## / 04 — EXPERIENCE & LEADERSHIP
 
-- **Business Analyst Intern — Choice India:** analytics dashboards, SQL query tables, business reporting and workflow automation exposure.
-- **Technology & Innovation Intern — One Globe Buildcon LLP:** web development and applied technology work.
-- **Sports Club President:** student leadership, event planning and cross-functional coordination.
-- **University Football Team — Vice-Captain:** team coordination and competitive sports.
-- **Sports:** national-level basketball participation; goalkeeper and team-sport experience.
+### Industry experience
 
-## / 05 — LIVE SIGNALS
+- **Business Analyst Intern — Choice India (May–July 2026):** Zoho Analytics dashboards and KPI reporting, SQL query tables, data preparation and workflow automation exposure. Client/company data is not reproduced here.
+- **Technology & Innovation Intern — One Globe Buildcon LLP (April–July 2025):** frontend development using HTML, CSS, JavaScript and React, alongside Python/ML exposure.
+
+### Campus leadership & sport
+
+- **Sports Club President, Universal AI University:** student-club leadership, event planning, marketing, operations and cross-functional coordination.
+- **Vice-Captain — University Football Team:** team coordination and tournament participation.
+- **National-level basketball player** and goalkeeper; sports leadership and competitive team experience.
+- Supported and led university sports events, including futsal and campus-wide tournament operations.
+
+### Education
+
+**B.Tech Data Science — Universal AI University**  
+Third year · Semester 6 · Expected graduation: 2028
+
+## / 05 — LIVE SIGNALS## / 05 — LIVE SIGNALS
 
 <div align="center">
 
