@@ -171,7 +171,7 @@ Third year · Semester 6 · Expected graduation: 2028
 
 Not everything here is a static profile.
 
-- [Systems Fieldbook](https://harshkhamkar26.github.io/) — explore the interactive system map.
+- [Systems Fieldbook](https://harshkhamkar26.github.io/harshkhamkar26/) — explore the interactive system map.
 - [Build Index](https://harshkhamkar26.github.io/harshkhamkar26/builds/) — filter projects by discipline and inspect the work.
 - [Command Terminal](https://harshkhamkar26.github.io/harshkhamkar26/terminal/) — explore the profile through a terminal-style interface.
 - [Data Defender Arcade](https://harshkhamkar26.github.io/harshkhamkar26/arcade/) — play the browser game and try to beat your score.
