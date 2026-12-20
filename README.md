@@ -88,7 +88,7 @@ Worked with HTML, CSS, JavaScript, React, and Python-based machine-learning work
 </p>
 
 <p align="center">
-  <sub>A living visualisation of my GitHub contribution activity. The animation refreshes daily.</sub>
+  <sub>A living visualisation of my GitHub contribution activity, refreshed automatically by GitHub Actions.</sub>
 </p>
 
 <p align="center">
