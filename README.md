@@ -1,175 +1,109 @@
-# 👋 Hi, I'm Harsh Khamkar
+# Harsh Khamkar | Applied Intelligence & Systems Lab
 
-> AI/ML & Data Science Undergraduate passionate about Artificial Intelligence, Data Analytics, Business Analytics, and scalable technology solutions.
+**Data Science Undergraduate · AI/ML Engineer in Progress · Applied AI & Research**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=harshkhamkar26\&color=0e75b6)](https://github.com/harshkhamkar26)
+I build data-driven products and research-oriented AI systems across **agentic intelligence, trustworthy machine learning, multimodal AI, and analytics engineering**. My focus is on turning real problems into measurable, explainable, and usable systems.
 
----
-
-# 🚀 About Me
-
-I’m a B.Tech student at Universal AI University specializing in Artificial Intelligence, Machine Learning, and Data Science.
-
-I enjoy building practical projects that combine:
-
-* Machine Learning
-* Data Analytics
-* Dashboarding
-* Business Intelligence
-* Web Development
-* Sports Analytics
-
-Alongside technology, I’ve also been actively involved in leadership, operations management, and university-level sports activities.
+[Portfolio](https://portfolio-tau-ebon-86.vercel.app/#depot) · [GitHub](https://github.com/harshkhamkar26) · [LinkedIn](https://www.linkedin.com/in/harsh-khamkar-b4a54a32a/) · [Email](mailto:harshkhamkar26@gmail.com)
 
 ---
 
-# 💼 Experience
+## Current direction
 
-## Data Analyst & Business Analyst Intern — Choice India
+I am a B.Tech Data Science student at Universal AI University (expected graduation: 2028), building toward work in applied AI, machine learning, agentic systems, and data science.
 
-**May 2026 – July 2026**
+My engineering interests:
 
-* Working on business and financial data analysis
-* Building dashboards and automated reports
-* Generating insights for strategic decision-making
-* Supporting analytics and reporting workflows
+- **Autonomous and agentic systems** — orchestration, tool use, evidence-grounded reasoning, human approval, and auditable execution.
+- **Trustworthy ML** — explainability, imbalanced learning, optimization, robustness, and evaluation.
+- **Multimodal intelligence** — audio-visual learning, temporal reasoning, and reliability-aware fusion.
+- **Data and decision intelligence** — SQL, analytics pipelines, business intelligence, and decision-support products.
+- **AI systems quality** — reproducibility, testing, latency, security boundaries, and observability.
 
-## Technology & Innovation Intern — One Globe Build Con LLP
+I distinguish implemented capabilities from ongoing research and future hypotheses. Research ideas are not presented as validated results.
 
-**Apr 2025 – Jul 2025**
+## Selected work
 
-* Developed frontend interfaces using HTML, CSS, JavaScript, and React.js
-* Worked on ML workflows using Python and Scikit-learn
-* Built dashboards and visualizations using Pandas, Matplotlib, Excel, and Power BI
+### 01 — Agentic AI & decision-support systems
 
----
+| Project | What it explores | Status / links |
+|---|---|---|
+| **SENTINEL-X** | Agentic SOC assessment, security-event analysis, evidence-backed investigation, controlled response, and auditability. | [Repository](https://github.com/harshkhamkar26/SENTINEL-X) |
+| **Finance Intelligence Agent (PL_agent)** | Evidence-grounded portfolio analytics and natural-language financial decision support, with a validation and security-oriented backend. | [Repository](https://github.com/harshkhamkar26/PL_agent) · [Live app](https://finance-intelligence-agent.vercel.app) · [API docs](https://finance-intelligence-agent.vercel.app/docs) |
+| **Vani AI Assistant** | Multilingual, context-aware communication assistant spanning web, browser extension, and mobile/keyboard surfaces. | [Repository](https://github.com/harshkhamkar26/vani_ai_assistant) · [Web app](https://vani-ai-companion.vercel.app/) |
 
-# 📌 Projects
+### 02 — Trustworthy machine learning & research
 
-## Student Performance Analysis using Explainable AI (SHAP)
+| Project | Research focus | Link |
+|---|---|---|
+| **Explainable Hyperparameter Optimization** | Imbalanced tabular classification, Optuna-based optimization, threshold selection, robustness, and SHAP explanation stability. | [Repository](https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI) |
+| **Student Performance XAI** | Student outcome modelling and SHAP-based interpretation. The repository documentation is being aligned with the latest target-definition and leakage-control experiments. | [Repository](https://github.com/harshkhamkar26/Student_Performance_XAI) |
+| **Multimodal Deepfake Detection** | Audio-visual evidence fusion, temporal analysis, modality reliability, and cross-manipulation evaluation. | [Repository](https://github.com/harshkhamkar26/multimodal-deepfake-detection) |
 
-* Built ML models to predict academic performance
-* Applied Explainable AI (SHAP) for model transparency
-* Analyzed feature importance and prediction behavior
+### 03 — Data, analytics & sports technology
 
-🔗 Repository:
-https://github.com/harshkhamkar26/Student_Performance_XAI
+| Project | Focus | Link |
+|---|---|---|
+| **Sports Analytics Research** | Data-driven analysis and research around sports performance. | [Repository](https://github.com/harshkhamkar26/Sports-Analytics-Research) |
+| **UAI Sports Club Platform** | Sports-club digital platform and student-facing workflows. | [Repository](https://github.com/harshkhamkar26/uai-sports-club-platform) |
+| **Sports Club Leaderboard** | Leaderboard and sports-event platform. | [Repository](https://github.com/harshkhamkar26/sports-club-leaderboard) |
+| **Sportsperson of the Year** | Web experience for sports recognition. | [Repository](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs) |
+| **Data Analytics Projects** | Analytics practice and project workspace. | [Repository](https://github.com/harshkhamkar26/-Data-Analytics-Projects) |
 
----
+### 04 — Software engineering & foundations
 
-## University Café Website
-
-* Developed responsive frontend modules
-* Improved user interaction and usability
-* Built scalable UI components using React.js
-
-🔗 Repository:
-https://github.com/harshkhamkar26/bistro-cafe-management-system
-
----
-
-## Bistro Café Management System
-
-* Developed backend functionalities using Java & Python
-* Optimized database operations and workflows
-* Improved management system performance
-
-🔗 Repository:
-https://github.com/harshkhamkar26/bistro-cafe-management-system
+- [Bistro Café Management System](https://github.com/harshkhamkar26/bistro-cafe-management-system) — web application and management workflows.
+- [AI/ML Learning Journey](https://github.com/harshkhamkar26/AI-ML-Learning-Journey) — structured learning and experiments.
+- [LeetCode Solutions](https://github.com/harshkhamkar26/LeetCode-Solutions) — data structures and algorithm practice.
+- [Sports Club UAI](https://github.com/harshkhamkar26/sports_club_uai) — sports-club project workspace.
 
 ---
 
-# 🛠 Technical Skills
+## Experience
 
-### Programming
+**Business Analyst Intern — Choice India** · May–July 2026  
+Worked on analytics and business-intelligence workflows, including Zoho Analytics dashboards, SQL query tables, sales reporting, and WhatsApp automation exploration.
 
-Python • SQL • C++ • HTML • CSS • JavaScript
+**Technology & Innovation Intern — One Globe Buildcon LLP** · April–July 2025  
+Worked with HTML, CSS, JavaScript, React, and Python-based machine-learning workflows.
 
-### AI & Data
+## Technical toolkit
 
-Machine Learning • Data Analysis • Business Analytics • Dashboarding • Reporting • Explainable AI
+**Languages & data:** Python, SQL, JavaScript, HTML, CSS  
+**ML & AI:** scikit-learn, TensorFlow, SHAP, model evaluation, explainable AI, optimization  
+**Analytics:** Pandas, NumPy, Excel, Power BI, Zoho Analytics, Jupyter Notebook  
+**Engineering:** React, Git, GitHub, APIs, testing, documentation  
+**AI development tools:** VS Code, Cursor, Antigravity, Claude, Codex, Trae, Kiro, Windsurf
 
-### Libraries & Tools
+> Tools and technologies listed here reflect areas I have worked with or explored; proficiency varies by tool and project.
 
-Pandas • NumPy • Matplotlib • Scikit-learn • TensorFlow • Power BI • Git • GitHub • Jupyter Notebook
+## Leadership & beyond engineering
 
-### Development
+- Sports Club President at Universal AI University.
+- Vice-Captain, university football team.
+- National-level basketball participation.
+- Supported and led university sports events, student engagement, and event operations.
 
-React.js • Frontend Development • APIs • Responsive Design
+## Research interests
 
-### Other Skills
+Agentic AI and autonomous security operations · Explainable and robust ML · Hyperparameter and multi-objective optimization · Multimodal learning · AI evaluation and governance · Data-driven decision systems.
 
-Leadership • Team Management • Problem Solving • Communication
+## Repository standards
 
----
+I aim to keep project repositories understandable and reproducible:
 
-# 📜 Certifications
+- A concise problem statement and clear project status.
+- Architecture, setup instructions, and reproducible commands.
+- Dataset provenance, licensing, and privacy notes.
+- Evaluation methodology and limitations.
+- Tests, configuration examples, and no committed secrets or raw restricted datasets.
 
-* Advanced Python
-* Advanced Excel
-* Prompt Engineering — DataCamp
-* SDG Certification — edX (Columbia University)
-* Climate Change Certification — edX (University of Edinburgh)
-* HCL Tech Certification
+## Connect
 
----
+I am open to **AI/ML, data science, analytics, and applied research collaborations**, as well as internships where I can contribute to real engineering problems.
 
-# 🏆 Leadership & Achievements
-
-* President — Sports Club, Universal AI University (2025–26)
-* Head of Operations — SMART Project
-* Event Head — Rush4Rush Intercollege Event
-* National & State Level Basketball Player
-* 1st Prize — Inter-College Basketball Competition
-
----
-
-# 🌱 Current Goals
-
-* Build strong AI/ML projects
-* Improve problem-solving & DSA
-* Work on sports analytics research
-* Contribute consistently on GitHub
-* Prepare for Germany MS journey (Winter 2028)
+[Portfolio](https://portfolio-tau-ebon-86.vercel.app/#depot) · [LinkedIn](https://www.linkedin.com/in/harsh-khamkar-b4a54a32a/) · [Email](mailto:harshkhamkar26@gmail.com)
 
 ---
 
-# 🌍 Languages
-
-* English
-* Hindi
-* Marathi
-* German (A1 — Learning)
-
----
-
-# 📫 Connect With Me
-
-📧 Email: [harshkhamkar26@gmail.com](mailto:harshkhamkar26@gmail.com)
-
-💼 LinkedIn:
-(https://www.linkedin.com/in/harsh-khamkar-b4a54a32a/)
-
-
-
----
-
-# 📊 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harshkhamkar26\&layout=compact\&theme=tokyonight)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshkhamkar26\&show_icons=true\&theme=tokyonight)
-
----
-
-# 🤝 Open to Collaborate
-
-I’m always open to:
-
-* internships
-* AI/ML collaborations
-* analytics projects
-* open-source contributions
-* research-focused opportunities
-
-Thanks for visiting my profile 🚀
+<sub>Built with a research-first mindset: clear evidence, honest status, reproducible work, and useful systems.</sub>
