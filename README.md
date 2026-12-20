@@ -2,10 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/profile-hero.svg" width="100%" alt="Harsh Khamkar — Applied Intelligence and Systems Lab" />
 
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/"><img src="https://img.shields.io/badge/01_EXPLORE-SYSTEMS_FIELDBOOK-D7F36A?style=for-the-badge&labelColor=171914" alt="Explore systems fieldbook" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/builds/"><img src="https://img.shields.io/badge/02_BROWSE-PROJECT_BUILDS-85BAFF?style=for-the-badge&labelColor=171914" alt="Browse project builds" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/"><img src="https://img.shields.io/badge/03_OPEN-COMMAND_TERMINAL-FF7657?style=for-the-badge&labelColor=171914" alt="Open command terminal" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/"><img src="https://img.shields.io/badge/04_PLAY-DATA_DEFENDER-D7F36A?style=for-the-badge&labelColor=171914" alt="Play Data Defender" /></a>
+<a href="https://harshkhamkar26.github.io/"><img src="https://img.shields.io/badge/01_EXPLORE-SYSTEMS_FIELDBOOK-D7F36A?style=for-the-badge&labelColor=171914" alt="Explore systems fieldbook" /></a>
+<a href="https://harshkhamkar26.github.io/builds/"><img src="https://img.shields.io/badge/02_BROWSE-PROJECT_BUILDS-85BAFF?style=for-the-badge&labelColor=171914" alt="Browse project builds" /></a>
+<a href="https://harshkhamkar26.github.io/terminal/"><img src="https://img.shields.io/badge/03_OPEN-COMMAND_TERMINAL-FF7657?style=for-the-badge&labelColor=171914" alt="Open command terminal" /></a>
+<a href="https://harshkhamkar26.github.io/arcade/"><img src="https://img.shields.io/badge/04_PLAY-DATA_DEFENDER-D7F36A?style=for-the-badge&labelColor=171914" alt="Play Data Defender" /></a>
 
 ### DATA SCIENCE · APPLIED AI · EXPLAINABLE ML · AGENTIC SYSTEMS
 
@@ -122,7 +122,7 @@ Responsive café management and ordering experience with menu browsing, cart int
 
 <div align="center">
 
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/builds/"><img src="https://img.shields.io/badge/OPEN_THE_INTERACTIVE_BUILD_INDEX-EXPLORE_ALL_PROJECTS-D7F36A?style=for-the-badge&labelColor=171914" alt="Open interactive build index" /></a>
+<a href="https://harshkhamkar26.github.io/builds/"><img src="https://img.shields.io/badge/OPEN_THE_INTERACTIVE_BUILD_INDEX-EXPLORE_ALL_PROJECTS-D7F36A?style=for-the-badge&labelColor=171914" alt="Open interactive build index" /></a>
 
 </div>
 
@@ -171,10 +171,10 @@ Third year · Semester 6 · Expected graduation: 2028
 
 Not everything here is a static profile.
 
-- [Systems Fieldbook](https://harshkhamkar26.github.io/harshkhamkar26/) — explore the interactive system map.
-- [Build Index](https://harshkhamkar26.github.io/harshkhamkar26/builds/) — filter projects by discipline and inspect the work.
-- [Command Terminal](https://harshkhamkar26.github.io/harshkhamkar26/terminal/) — explore the profile through a terminal-style interface.
-- [Data Defender Arcade](https://harshkhamkar26.github.io/harshkhamkar26/arcade/) — play the browser game and try to beat your score.
+- [Systems Fieldbook](https://harshkhamkar26.github.io/) — explore the interactive system map.
+- [Build Index](https://harshkhamkar26.github.io/builds/) — filter projects by discipline and inspect the work.
+- [Command Terminal](https://harshkhamkar26.github.io/terminal/) — explore the profile through a terminal-style interface.
+- [Data Defender Arcade](https://harshkhamkar26.github.io/arcade/) — play the browser game and try to beat your score.
 
 <div align="center">
 
