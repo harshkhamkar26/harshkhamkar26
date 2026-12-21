@@ -32,6 +32,7 @@ I'm **Harsh Khamkar**, a **third-year B.Tech Data Science student (Semester 6)**
 - **Trustworthy ML research:** finishing experimental analysis and manuscript development for explainable hyperparameter optimization.
 - **Multimodal deepfake detection:** dataset verification and restart-safe preprocessing pilot before baseline training.
 - **SENTINEL-X:** requirements, architecture, threat model and implementation roadmap established; engineering phases remain ahead.
+- **Mitti Mitra:** deployed farmer-first, offline-capable agricultural intelligence PWA with deterministic agronomy, weather, soil, crop, ledger and market workflows; v3 roadmap adds a Farm Digital Twin, satellite intelligence and evidence-backed farm planning.
 
 ## / 01 — SELECTED BUILDS
 
@@ -59,6 +60,15 @@ Cross-platform communication assistant spanning Web Studio, browser extension, A
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/mitti-mitra.svg" width="100%" alt="Mitti Mitra offline-first agricultural intelligence platform" />
+### MITTI MITRA — SOIL FRIEND
+Farmer-first, offline-capable agricultural intelligence PWA for India. The implemented v2 includes deterministic soil, crop, irrigation and fertilizer logic, live/cached weather, multilingual Baburao local RAG, farm ledger, profitability, MSP/schemes and pest triage.
+
+**Status:** V2 deployed · V3 roadmap defined; satellite monitoring, Farm Digital Twin and advanced AI workflows are planned, not yet claimed as implemented.
+
+[Live PWA ↗](https://mitti-mitra-gamma.vercel.app) · [Repository ↗](https://github.com/harshkhamkar26/mitti-mitra)
+</td>
 <td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/trustworthy-ml.svg" width="100%" alt="Explainable hyperparameter optimization visual" />
 ### EXPLAINABLE HYPERPARAMETER OPTIMIZATION
@@ -135,6 +145,7 @@ Responsive café management and ordering experience with menu browsing, cart int
 | Multimodal Audio-Visual Deepfake Detection | LAV-DF verification and preprocessing pilot; no final model claims |
 | Agentic AI Autonomous SOC / SENTINEL-X | Requirements and architecture baseline; implementation roadmap |
 | Pressure-Based IPL Performance Analytics | Research pipeline, model comparisons and cross-league evaluation documented |
+| Mitti Mitra v3 — Farm Intelligence Roadmap | V2 product deployed; Digital Twin, satellite intelligence and advanced orchestration remain roadmap items |
 
 No paper is represented as accepted or published unless that status is confirmed. No proposed architecture is described as a finished implementation.
 
