@@ -8,7 +8,13 @@ This index groups the public repositories in this GitHub account by the kind of 
 |---|---|---|
 | [harshkhamkar26](https://github.com/harshkhamkar26/harshkhamkar26) | GitHub profile README and repository navigation | Main professional profile and repository index |
 
-## 1. Applied AI and agentic systems
+## 1. AgriTech and farm intelligence
+
+| Repository | Focus | Current presentation |
+|---|---|---|
+| [mitti-mitra](https://github.com/harshkhamkar26/mitti-mitra) | Farmer-first offline agricultural intelligence PWA; deterministic agronomy, weather, soil, crop, ledger and market workflows | V2 deployed; V3 Farm Digital Twin, satellite intelligence and advanced action planning are roadmap items |
+
+## 2. Applied AI and agentic systems
 
 | Repository | Focus | Current presentation |
 |---|---|---|
@@ -17,7 +23,7 @@ This index groups the public repositories in this GitHub account by the kind of 
 | [SENTINEL-X](https://github.com/harshkhamkar26/SENTINEL-X) | Agentic SOC architecture, threat investigation, approval-gated response | Architecture and requirements documented; implementation ongoing |
 | [multimodal-deepfake-detection](https://github.com/harshkhamkar26/multimodal-deepfake-detection) | Audio-visual deepfake detection research | Research architecture and evaluation planning |
 
-## 2. Machine learning and explainable AI research
+## 3. Machine learning and explainable AI research
 
 | Repository | Focus | Current presentation |
 |---|---|---|
@@ -25,13 +31,13 @@ This index groups the public repositories in this GitHub account by the kind of 
 | [Student_Performance_XAI](https://github.com/harshkhamkar26/Student_Performance_XAI) | Student outcome modelling and SHAP interpretation | Research project; associated manuscript submitted / under review |
 | [Sports-Analytics-Research](https://github.com/harshkhamkar26/Sports-Analytics-Research) | IPL pressure analysis, win probability, player archetypes and BBL comparison | Research and analytics project |
 
-## 3. Data analytics and business intelligence
+## 4. Data analytics and business intelligence
 
 | Repository | Focus | Current presentation |
 |---|---|---|
 | [-Data-Analytics-Projects](https://github.com/harshkhamkar26/-Data-Analytics-Projects) | Data preparation, SQL, dashboards and BI | Workspace; public project artifacts are still being organized |
 
-## 4. Full-stack and product engineering
+## 5. Full-stack and product engineering
 
 | Repository | Focus | Current presentation |
 |---|---|---|
@@ -42,7 +48,7 @@ This index groups the public repositories in this GitHub account by the kind of 
 | [sports-club-leaderboard](https://github.com/harshkhamkar26/sports-club-leaderboard) | Intended sports leaderboard / event product | README currently matches the Sportsperson of the Year repository; scope needs confirmation |
 | [sportsperson-of-the-year-nextjs](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs) | Sportsperson recognition web application | Product repository |
 
-## 5. Learning and problem-solving
+## 6. Learning and problem-solving
 
 | Repository | Focus |
 |---|---|
@@ -52,11 +58,11 @@ This index groups the public repositories in this GitHub account by the kind of 
 ## Suggested profile pin order
 
 1. PL_agent — deployed applied-AI product
-2. Hyperparameter-Optimization-XAI — research depth
-3. SENTINEL-X — agentic AI and security direction
-4. Student_Performance_XAI — explainable ML research
-5. vani_ai_assistant — multilingual AI product direction
-6. portfolio — central portfolio website
+2. mitti-mitra — deployed AgriTech product
+3. Hyperparameter-Optimization-XAI — research depth
+4. SENTINEL-X — agentic AI and security direction
+5. Student_Performance_XAI — explainable ML research
+6. vani_ai_assistant — multilingual AI product direction
 
 Pin order is a manual GitHub profile setting and is not changed by this file.
 
