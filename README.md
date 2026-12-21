@@ -61,15 +61,6 @@ Cross-platform communication assistant spanning Web Studio, browser extension, A
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/mitti-mitra.svg" width="100%" alt="Mitti Mitra offline-first agricultural intelligence platform" />
-### MITTI MITRA — SOIL FRIEND
-Farmer-first, offline-capable agricultural intelligence PWA for India. The implemented v2 includes deterministic soil, crop, irrigation and fertilizer logic, live/cached weather, multilingual Baburao local RAG, farm ledger, profitability, MSP/schemes and pest triage.
-
-**Status:** V2 deployed · V3 roadmap defined; satellite monitoring, Farm Digital Twin and advanced AI workflows are planned, not yet claimed as implemented.
-
-[Live PWA ↗](https://mitti-mitra-gamma.vercel.app) · [Repository ↗](https://github.com/harshkhamkar26/mitti-mitra)
-</td>
-<td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/trustworthy-ml.svg" width="100%" alt="Explainable hyperparameter optimization visual" />
 ### EXPLAINABLE HYPERPARAMETER OPTIMIZATION
 Imbalanced Bank Marketing classification research covering class weighting, SMOTENC, Optuna single- and multi-objective HPO, threshold optimization, repeated-seed robustness and SHAP explanation stability.
@@ -126,6 +117,17 @@ Responsive café management and ordering experience with menu browsing, cart int
 **Status:** Full-stack project
 
 [Repository ↗](https://github.com/harshkhamkar26/bistro-cafe-management-system)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/mitti-mitra.svg" width="100%" alt="Mitti Mitra offline-first agricultural intelligence platform" />
+### MITTI MITRA — SOIL FRIEND
+Farmer-first, offline-capable agricultural intelligence PWA for India. The implemented v2 includes deterministic soil, crop, irrigation and fertilizer logic, live/cached weather, multilingual Baburao local RAG, farm ledger, profitability, MSP/schemes and pest triage.
+
+**Status:** V2 deployed · V3 roadmap defined; satellite monitoring, Farm Digital Twin and advanced AI workflows are planned, not yet claimed as implemented.
+
+[Live PWA ↗](https://mitti-mitra-gamma.vercel.app) · [Repository ↗](https://github.com/harshkhamkar26/mitti-mitra)
 </td>
 </tr>
 </table>
