@@ -133,6 +133,7 @@ Farmer-first, offline-capable agricultural intelligence PWA for India. The imple
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/holdright.svg" width="100%" alt="HoldRight evidence-updating debit-hold system visual" />
 ### HOLDRIGHT — EVIDENCE-UPDATING DEBIT-HOLD PROTOTYPE
 Research prototype studying how much disputed money to hold, for how long, and when to release or escalate as new evidence arrives. Includes causal event-time replay (`47.6%` out-of-order rows sorted, zero future-mutation leakage), LightGBM + rolling graph features (`0.4298` sealed-test PR-AUC on IBM AML `HI-Small` after ablating `day_of_week`), exact integer minor-unit FIFO/LIFO/Proportional taint tracing, SHA-256 hash-chained `AuditLog`, RBI/2026-27/311 excerpt-mapped workflow timers, FastAPI API, Streamlit dashboard, and 6 Mermaid UML diagrams.
 
