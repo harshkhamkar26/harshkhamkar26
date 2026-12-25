@@ -139,7 +139,7 @@ Research prototype studying how much disputed money to hold, for how long, and w
 
 **Status:** `v1.0.0` complete · `42/42 pytest` passing · synthetic data only (no live bank integration or RBI compliance claim). Honest evaluation reports both wins (`20.6×` fewer innocent INR-days vs full freeze; `73.7% → 3.3%` alert expiry) and failures (`start-low` drops 18.4pp intercept; sub-minute VASP drains defeat post-complaint holds).
 
-[Repository ↗](https://github.com/harshkhamkar26/holdright) · [Final Eval Report ↗](https://github.com/harshkhamkar26/holdright/blob/main/docs/08_final_evaluation_report.md) · [UML Diagrams ↗](https://github.com/harshkhamkar26/holdright/tree/main/docs/uml)
+[Live demo ↗](https://holdright-omega.vercel.app) · [API docs ↗](https://holdright-omega.vercel.app/api/docs) · [Repository ↗](https://github.com/harshkhamkar26/holdright) · [Final Eval Report ↗](https://github.com/harshkhamkar26/holdright/blob/main/docs/08_final_evaluation_report.md) · [UML Diagrams ↗](https://github.com/harshkhamkar26/holdright/tree/main/docs/uml)
 </td>
 </tr>
 </table>
