@@ -32,6 +32,7 @@ I'm **Harsh Khamkar**, a **third-year B.Tech Data Science student (Semester 6)**
 - **Trustworthy ML research:** finishing experimental analysis and manuscript development for explainable hyperparameter optimization.
 - **Multimodal deepfake detection:** dataset verification and restart-safe preprocessing pilot before baseline training.
 - **SENTINEL-X:** requirements, architecture, threat model and implementation roadmap established; engineering phases remain ahead.
+- **HoldRight (`v1.0.0`):** event-time evidence-updating debit-hold research prototype with causal LightGBM (`0.4298` sealed-test PR-AUC on IBM AML `HI-Small`), exact FIFO/LIFO/Proportional taint tracing, hash-chained audit log, FastAPI API and Streamlit explorer (synthetic data only; no RBI compliance claim).
 - **Mitti Mitra:** deployed farmer-first, offline-capable agricultural intelligence PWA with deterministic agronomy, weather, soil, crop, ledger and market workflows; v3 roadmap adds a Farm Digital Twin, satellite intelligence and evidence-backed farm planning.
 
 ## / 01 — SELECTED BUILDS
@@ -130,6 +131,16 @@ Farmer-first, offline-capable agricultural intelligence PWA for India. The imple
 [Live PWA ↗](https://mitti-mitra-gamma.vercel.app) · [Repository ↗](https://github.com/harshkhamkar26/mitti-mitra)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+### HOLDRIGHT — EVIDENCE-UPDATING DEBIT-HOLD PROTOTYPE
+Research prototype studying how much disputed money to hold, for how long, and when to release or escalate as new evidence arrives. Includes causal event-time replay (`47.6%` out-of-order rows sorted, zero future-mutation leakage), LightGBM + rolling graph features (`0.4298` sealed-test PR-AUC on IBM AML `HI-Small` after ablating `day_of_week`), exact integer minor-unit FIFO/LIFO/Proportional taint tracing, SHA-256 hash-chained `AuditLog`, RBI/2026-27/311 excerpt-mapped workflow timers, FastAPI API, Streamlit dashboard, and 6 Mermaid UML diagrams.
+
+**Status:** `v1.0.0` complete · `42/42 pytest` passing · synthetic data only (no live bank integration or RBI compliance claim). Honest evaluation reports both wins (`20.6×` fewer innocent INR-days vs full freeze; `73.7% → 3.3%` alert expiry) and failures (`start-low` drops 18.4pp intercept; sub-minute VASP drains defeat post-complaint holds).
+
+[Repository ↗](https://github.com/harshkhamkar26/holdright) · [Final Eval Report ↗](https://github.com/harshkhamkar26/holdright/blob/main/docs/08_final_evaluation_report.md) · [UML Diagrams ↗](https://github.com/harshkhamkar26/holdright/tree/main/docs/uml)
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -151,7 +162,7 @@ Farmer-first, offline-capable agricultural intelligence PWA for India. The imple
 
 No paper is represented as accepted or published unless that status is confirmed. No proposed architecture is described as a finished implementation.
 
-## / 03 — ENGINEERING TOOLKIT## / 03 — ENGINEERING TOOLKIT
+## / 03 — ENGINEERING TOOLKIT
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nodejs,mysql,mongodb,tensorflow,pytorch,git,github,vscode&theme=dark" alt="Programming and engineering tools" />
@@ -159,7 +170,7 @@ No paper is represented as accepted or published unless that status is confirmed
 
 | Data & ML | Product & engineering | Analytics |
 |---|---|---|
-| Python, Pandas, NumPy, scikit-learn, TensorFlow, SHAP | React, JavaScript, HTML, CSS, Express, MongoDB | SQL, Excel, Power BI, Zoho Analytics, Jupyter |
+| Python, Pandas, NumPy, scikit-learn, LightGBM, TensorFlow, SHAP | FastAPI, Streamlit, React, JavaScript, HTML, CSS, Express, MongoDB | SQL, Excel, Power BI, Zoho Analytics, Jupyter |
 
 ## / 04 — EXPERIENCE & LEADERSHIP
 
