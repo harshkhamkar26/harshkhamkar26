@@ -2,10 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/profile-hero.svg" width="100%" alt="Harsh Khamkar — Applied Intelligence and Systems Lab" />
 
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/"><img src="https://img.shields.io/badge/01_EXPLORE-SYSTEMS_FIELDBOOK-D7F36A?style=for-the-badge&labelColor=171914" alt="Explore systems fieldbook" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/builds/"><img src="https://img.shields.io/badge/02_BROWSE-PROJECT_BUILDS-85BAFF?style=for-the-badge&labelColor=171914" alt="Browse project builds" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/"><img src="https://img.shields.io/badge/03_OPEN-COMMAND_TERMINAL-FF7657?style=for-the-badge&labelColor=171914" alt="Open command terminal" /></a>
-<a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/"><img src="https://img.shields.io/badge/04_PLAY-DATA_DEFENDER-D7F36A?style=for-the-badge&labelColor=171914" alt="Play Data Defender" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/"><img src="https://img.shields.io/badge/EXPLORE-SYSTEMS_FIELDBOOK-D7F36A?style=for-the-badge&labelColor=171914" alt="Explore systems fieldbook" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/builds/"><img src="https://img.shields.io/badge/BROWSE-PROJECT_BUILDS-85BAFF?style=for-the-badge&labelColor=171914" alt="Browse project builds" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/terminal/"><img src="https://img.shields.io/badge/OPEN-COMMAND_TERMINAL-FF7657?style=for-the-badge&labelColor=171914" alt="Open command terminal" /></a>
+<a href="https://harshkhamkar26.github.io/harshkhamkar26/arcade/"><img src="https://img.shields.io/badge/PLAY-DATA_DEFENDER-D7F36A?style=for-the-badge&labelColor=171914" alt="Play Data Defender" /></a>
 
 ### DATA SCIENCE · APPLIED AI · EXPLAINABLE ML · AGENTIC SYSTEMS
 
@@ -17,7 +17,7 @@
 
 ---
 
-## / 00 — FIELD PROFILE
+## FIELD PROFILE
 
 I'm **Harsh Khamkar**, a **third-year B.Tech Data Science student (Semester 6)** at Universal AI University, graduating in **2028**. I work across applied AI, machine learning research, data analytics and software engineering—with a focus on building systems that can be tested, inspected and explained.
 
@@ -35,7 +35,7 @@ I'm **Harsh Khamkar**, a **third-year B.Tech Data Science student (Semester 6)**
 - **HoldRight (`v1.0.0`):** event-time evidence-updating debit-hold research prototype with causal LightGBM (`0.4298` sealed-test PR-AUC on IBM AML `HI-Small`), exact FIFO/LIFO/Proportional taint tracing, hash-chained audit log, FastAPI API and Streamlit explorer (synthetic data only; no RBI compliance claim).
 - **Mitti Mitra:** deployed farmer-first, offline-capable agricultural intelligence PWA with deterministic agronomy, weather, soil, crop, ledger and market workflows; v3 roadmap adds a Farm Digital Twin, satellite intelligence and evidence-backed farm planning.
 
-## / 01 — SELECTED BUILDS
+## SELECTED BUILDS
 
 The status labels below reflect the current repository documentation—not proposed end-state features.
 
@@ -150,7 +150,7 @@ Research prototype studying how much disputed money to hold, for how long, and w
 
 </div>
 
-## / 02 — RESEARCH DESK
+## RESEARCH
 
 | Research track | Evidence-backed status |
 |---|---|
@@ -163,7 +163,7 @@ Research prototype studying how much disputed money to hold, for how long, and w
 
 No paper is represented as accepted or published unless that status is confirmed. No proposed architecture is described as a finished implementation.
 
-## / 03 — ENGINEERING TOOLKIT
+## ENGINEERING TOOLKIT
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nodejs,mysql,mongodb,tensorflow,pytorch,git,github,vscode&theme=dark" alt="Programming and engineering tools" />
@@ -173,7 +173,7 @@ No paper is represented as accepted or published unless that status is confirmed
 |---|---|---|
 | Python, Pandas, NumPy, scikit-learn, LightGBM, TensorFlow, SHAP | FastAPI, Streamlit, React, JavaScript, HTML, CSS, Express, MongoDB | SQL, Excel, Power BI, Zoho Analytics, Jupyter |
 
-## / 04 — EXPERIENCE & LEADERSHIP
+## EXPERIENCE & LEADERSHIP
 
 ### Industry experience
 
@@ -192,7 +192,7 @@ No paper is represented as accepted or published unless that status is confirmed
 **B.Tech Data Science — Universal AI University**  
 Third year · Semester 6 · Expected graduation: 2028
 
-## / 05 — INTERACTIVE CORNER
+## EXPLORE
 
 Not everything here is a static profile.
 
