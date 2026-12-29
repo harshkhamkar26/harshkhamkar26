@@ -33,6 +33,7 @@ I'm **Harsh Khamkar**, a **third-year B.Tech Data Science student (Semester 6)**
 - **Multimodal deepfake detection:** dataset verification and restart-safe preprocessing pilot before baseline training.
 - **SENTINEL-X:** requirements, architecture, threat model and implementation roadmap established; engineering phases remain ahead.
 - **HoldRight (`v1.0.0`):** event-time evidence-updating debit-hold research prototype with causal LightGBM (`0.4298` sealed-test PR-AUC on IBM AML `HI-Small`), exact FIFO/LIFO/Proportional taint tracing, hash-chained audit log, FastAPI API and Streamlit explorer (synthetic data only; no RBI compliance claim).
+- **ShelfPulse:** local-first perishable replenishment prototype (`FreshRetailNet-50K`, 4.5M rows, CC BY 4.0) solving P1–P10 — empty-shelf demand recovery (`0.5016 → 0.2639` daily WAPE), joint `(D, L)` lead-time simulation (`-36.4%` disrupted holdout cost), online ACI calibration (`72.5% → 80.2%`), HiGHS MILP budget splitter (`+27.8%` crisis lift), markdown rescue, waste CO₂e accounting, case-pack rounding, FastAPI API and native-dark Streamlit UI (`29/29 pytest`, local app).
 - **Mitti Mitra:** deployed farmer-first, offline-capable agricultural intelligence PWA with deterministic agronomy, weather, soil, crop, ledger and market workflows; v3 roadmap adds a Farm Digital Twin, satellite intelligence and evidence-backed farm planning.
 
 ## SELECTED BUILDS
@@ -140,6 +141,16 @@ Research prototype studying how much disputed money to hold, for how long, and w
 **Status:** `v1.0.0` complete · `42/42 pytest` passing · synthetic data only (no live bank integration or RBI compliance claim). Honest evaluation reports both wins (`20.6×` fewer innocent INR-days vs full freeze; `73.7% → 3.3%` alert expiry) and failures (`start-low` drops 18.4pp intercept; sub-minute VASP drains defeat post-complaint holds).
 
 [Live demo ↗](https://holdright-omega.vercel.app) · [API docs ↗](https://holdright-omega.vercel.app/api/docs) · [Repository ↗](https://github.com/harshkhamkar26/holdright) · [Final Eval Report ↗](https://github.com/harshkhamkar26/holdright/blob/main/docs/08_final_evaluation_report.md) · [UML Diagrams ↗](https://github.com/harshkhamkar26/holdright/tree/main/docs/uml)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+### SHELFPULSE — STOCKOUT-AWARE PERISHABLE REPLENISHMENT
+Plain-English decision-support studio built on `FreshRetailNet-50K` (4.5M rows, CC BY 4.0) that fixes empty-shelf censored demand (`-47%` daily WAPE, bias `-50.2% → +3.6%`), simulates unpredictable deliveries (`-36.4%` disrupted holdout cost), self-adjusts uncertainty ranges with online ACI (`72.5% → 80.2%` coverage, `2d` rush alert), splits limited cash & fridge space via exact HiGHS MILP (`+10.7%` to `+27.8%` vs greedy, funding `2.5–3.6×` more SKUs), and quantifies end-of-day markdown rescue (`-25.8%` 1d, `-10.4%` 2d, `-35.5%` 3d), illustrative Scope 3 waste CO₂e, and supplier case-pack rounding.
+
+**Status:** P1–P10 complete · `29/29 pytest` passing · Visual Chrome audit done · Localhost app (intentionally not deployed to Vercel; no real savings claimed).
+
+[Repository ↗](https://github.com/harshkhamkar26/stockout-aware-replenishment) · [Phase 7 Industry Report ↗](https://github.com/harshkhamkar26/stockout-aware-replenishment/blob/main/docs/phase7_industry_readiness_report.md) · [Localhost Setup ↗](https://github.com/harshkhamkar26/stockout-aware-replenishment#how-to-start-the-website-on-localhost)
 </td>
 </tr>
 </table>
