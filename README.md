@@ -122,35 +122,37 @@ Responsive café management and ordering experience with menu browsing, cart int
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/mitti-mitra.svg" width="100%" alt="Mitti Mitra offline-first agricultural intelligence platform" />
-### MITTI MITRA — SOIL FRIEND
+
+<h3>MITTI MITRA — SOIL FRIEND</h3>
 Farmer-first, offline-capable agricultural intelligence PWA for India. The implemented v2 includes deterministic soil, crop, irrigation and fertilizer logic, live/cached weather, multilingual Baburao local RAG, farm ledger, profitability, MSP/schemes and pest triage.
 
-**Status:** V2 deployed · V3 roadmap defined; satellite monitoring, Farm Digital Twin and advanced AI workflows are planned, not yet claimed as implemented.
+<strong>Status:</strong> V2 deployed · V3 roadmap defined; satellite monitoring, Farm Digital Twin and advanced AI workflows are planned, not yet claimed as implemented.
 
-[Live PWA ↗](https://mitti-mitra-gamma.vercel.app) · [Repository ↗](https://github.com/harshkhamkar26/mitti-mitra)
+<a href="https://mitti-mitra-gamma.vercel.app">Live PWA ↗</a> · <a href="https://github.com/harshkhamkar26/mitti-mitra">Repository ↗</a>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/holdright.svg" width="100%" alt="HoldRight evidence-updating debit-hold system visual" />
-### HOLDRIGHT — EVIDENCE-UPDATING DEBIT-HOLD PROTOTYPE
-Research prototype studying how much disputed money to hold, for how long, and when to release or escalate as new evidence arrives. Includes causal event-time replay (`47.6%` out-of-order rows sorted, zero future-mutation leakage), LightGBM + rolling graph features (`0.4298` sealed-test PR-AUC on IBM AML `HI-Small` after ablating `day_of_week`), exact integer minor-unit FIFO/LIFO/Proportional taint tracing, SHA-256 hash-chained `AuditLog`, RBI/2026-27/311 excerpt-mapped workflow timers, FastAPI API, Streamlit dashboard, and 6 Mermaid UML diagrams.
 
-**Status:** `v1.0.0` complete · `42/42 pytest` passing · synthetic data only (no live bank integration or RBI compliance claim). Honest evaluation reports both wins (`20.6×` fewer innocent INR-days vs full freeze; `73.7% → 3.3%` alert expiry) and failures (`start-low` drops 18.4pp intercept; sub-minute VASP drains defeat post-complaint holds).
+<h3>HOLDRIGHT — EVIDENCE-UPDATING DEBIT-HOLD PROTOTYPE</h3>
+Research prototype studying how much disputed money to hold, for how long, and when to release or escalate as new evidence arrives. Includes causal event-time replay (<code>47.6%</code> out-of-order rows sorted), LightGBM + rolling graph features (<code>0.4298</code> sealed-test PR-AUC on IBM AML <code>HI-Small</code>), exact FIFO/LIFO/Proportional taint tracing, SHA-256 hash-chained <code>AuditLog</code>, FastAPI API, Streamlit dashboard, and 6 Mermaid UML diagrams.
 
-[Live demo ↗](https://holdright-omega.vercel.app) · [API docs ↗](https://holdright-omega.vercel.app/api/docs) · [Repository ↗](https://github.com/harshkhamkar26/holdright) · [Final Eval Report ↗](https://github.com/harshkhamkar26/holdright/blob/main/docs/08_final_evaluation_report.md) · [UML Diagrams ↗](https://github.com/harshkhamkar26/holdright/tree/main/docs/uml)
+<strong>Status:</strong> <code>v1.0.0</code> complete · <code>42/42 pytest</code> passing · synthetic data only (no live bank integration or RBI compliance claim).
+
+<a href="https://holdright-omega.vercel.app">Live demo ↗</a> · <a href="https://holdright-omega.vercel.app/api/docs">API docs ↗</a> · <a href="https://github.com/harshkhamkar26/holdright">Repository ↗</a> · <a href="https://github.com/harshkhamkar26/holdright/blob/main/docs/08_final_evaluation_report.md">Eval Report ↗</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
-### SHELFPULSE — STOCKOUT-AWARE PERISHABLE REPLENISHMENT
-Plain-English decision-support studio built on `FreshRetailNet-50K` (4.5M rows, CC BY 4.0) that fixes empty-shelf censored demand (`-47%` daily WAPE, bias `-50.2% → +3.6%`), simulates unpredictable deliveries (`-36.4%` disrupted holdout cost), self-adjusts uncertainty ranges with online ACI (`72.5% → 80.2%` coverage, `2d` rush alert), splits limited cash & fridge space via exact HiGHS MILP (`+10.7%` to `+27.8%` vs greedy, funding `2.5–3.6×` more SKUs), and quantifies end-of-day markdown rescue (`-25.8%` 1d, `-10.4%` 2d, `-35.5%` 3d), illustrative Scope 3 waste CO₂e, and supplier case-pack rounding.
+<img src="https://raw.githubusercontent.com/harshkhamkar26/harshkhamkar26/main/assets/shelfpulse.svg" width="100%" alt="ShelfPulse stockout-aware perishable replenishment studio" />
 
-**Status:** P1–P10 complete · `29/29 pytest` passing · Visual Chrome audit done · Localhost app (intentionally not deployed to Vercel; no real savings claimed).
+<h3>SHELFPULSE — STOCKOUT-AWARE PERISHABLE REPLENISHMENT</h3>
+Plain-English decision-support studio built on <code>FreshRetailNet-50K</code> (4.5M rows, CC BY 4.0) that fixes empty-shelf censored demand (<code>-47%</code> daily WAPE, bias <code>-50.2% → +3.6%</code>), simulates unpredictable deliveries (<code>-36.4%</code> disrupted holdout cost), self-adjusts uncertainty ranges with online ACI (<code>72.5% → 80.2%</code> coverage, <code>2d</code> rush alert), splits limited cash &amp; fridge space via exact HiGHS MILP (<code>+10.7%</code> to <code>+27.8%</code> vs greedy, funding <code>2.5–3.6×</code> more SKUs), and quantifies end-of-day markdown rescue (<code>-25.8%</code> 1d, <code>-10.4%</code> 2d, <code>-35.5%</code> 3d), illustrative Scope 3 waste CO₂e, and supplier case-pack rounding.
 
-[Repository ↗](https://github.com/harshkhamkar26/stockout-aware-replenishment) · [Phase 7 Industry Report ↗](https://github.com/harshkhamkar26/stockout-aware-replenishment/blob/main/docs/phase7_industry_readiness_report.md) · [Localhost Setup ↗](https://github.com/harshkhamkar26/stockout-aware-replenishment#how-to-start-the-website-on-localhost)
+<strong>Status:</strong> P1–P10 complete · <code>29/29 pytest</code> passing · Visual Chrome audit done · Localhost app (intentionally not deployed to Vercel; no real savings claimed).
+
+<a href="https://github.com/harshkhamkar26/stockout-aware-replenishment">Repository ↗</a> · <a href="https://github.com/harshkhamkar26/stockout-aware-replenishment/blob/main/docs/phase7_industry_readiness_report.md">Phase 7 Industry Report ↗</a> · <a href="https://github.com/harshkhamkar26/stockout-aware-replenishment#how-to-start-the-website-on-localhost">Localhost Setup ↗</a>
 </td>
 </tr>
 </table>
