@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">ShelfPulse — Stockout-Aware Perishable Replenishment</title>
+  <desc id="desc">Visual card showing ShelfPulse order intelligence: 24-hour sell-out dial, 4-step replenishment math, FIFO freshness tray, and verified P1-P10 benchmark metrics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1915"/>
+      <stop offset="55%" stop-color="#0B1210"/>
+      <stop offset="100%" stop-color="#09130F"/>
+    </linearGradient>
+    <radialGradient id="glowMint" cx="18%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#4AF0B3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4AF0B3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSaff" cx="86%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#F7BC58" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F7BC58" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mintBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F9D73"/>
+      <stop offset="100%" stop-color="#4AF0B3"/>
+    </linearGradient>
+    <linearGradient id="coralBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D94B3D"/>
+      <stop offset="100%" stop-color="#FF7666"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(184,224,204,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#glowMint)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#glowSaff)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="21" fill="none" stroke="rgba(184,224,204,0.18)" stroke-width="2"/>
+
+  <!-- Left column: identity & metrics -->
+  <g transform="translate(68, 76)">
+    <rect x="0" y="0" width="236" height="32" rx="16" fill="rgba(74,240,179,0.12)" stroke="rgba(74,240,179,0.38)" stroke-width="1.2"/>
+    <circle cx="18" cy="16" r="5" fill="#4AF0B3"/>
+    <text x="32" y="21" fill="#4AF0B3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.4">P1–P10 · LOCAL STUDIO</text>
+
+    <text x="0" y="128" fill="#F1F7F4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="88" font-weight="800" letter-spacing="-3">Shelf<tspan fill="#4AF0B3" font-style="italic" font-weight="600">Pulse</tspan></text>
+
+    <text x="0" y="176" fill="#D5E4DC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="500">Stockout-aware perishable replenishment</text>
+    <text x="0" y="212" fill="#8EA69B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19">Order fresh food smarter — even when empty shelves hide true</text>
+    <text x="0" y="238" fill="#8EA69B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19">demand and delivery trucks run unpredictably late.</text>
+
+    <!-- 3 crisp metric cards -->
+    <g transform="translate(0, 290)">
+      <rect x="0" y="0" width="166" height="96" rx="14" fill="rgba(18,32,26,0.9)" stroke="rgba(184,224,204,0.18)" stroke-width="1.4"/>
+      <text x="18" y="26" fill="#8EA69B" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">HIDDEN DEMAND</text>
+      <text x="18" y="64" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="31" font-weight="700">-47%</text>
+      <text x="18" y="84" fill="#AEC2B8" font-family="system-ui, sans-serif" font-size="12">Daily WAPE (0.50→0.26)</text>
+
+      <rect x="182" y="0" width="174" height="96" rx="14" fill="rgba(18,32,26,0.9)" stroke="rgba(184,224,204,0.18)" stroke-width="1.4"/>
+      <text x="200" y="26" fill="#8EA69B" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">DISRUPTED HOLD</text>
+      <text x="200" y="64" fill="#F7BC58" font-family="ui-monospace, Menlo, monospace" font-size="31" font-weight="700">-36.4%</text>
+      <text x="200" y="84" fill="#AEC2B8" font-family="system-ui, sans-serif" font-size="12">Cost · fill 59% → 87%</text>
+
+      <rect x="372" y="0" width="176" height="96" rx="14" fill="rgba(18,32,26,0.9)" stroke="rgba(184,224,204,0.18)" stroke-width="1.4"/>
+      <text x="390" y="26" fill="#8EA69B" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">MILP SPLIT LIFT</text>
+      <text x="390" y="64" fill="#F1F7F4" font-family="ui-monospace, Menlo, monospace" font-size="31" font-weight="700">+27.8%</text>
+      <text x="390" y="84" fill="#AEC2B8" font-family="system-ui, sans-serif" font-size="12">3.6× more SKUs funded</text>
+    </g>
+
+    <text x="0" y="428" fill="#6F887D" font-family="ui-monospace, Menlo, monospace" font-size="12.5" letter-spacing="1.2">FRESHRETAILNET-50K (4.5M ROWS) · LIGHTGBM · ACI · HIGHS MILP · 29/29 PYTEST</text>
+  </g>
+
+  <!-- Right column: precision instrument panel -->
+  <g transform="translate(668, 68)">
+    <rect x="0" y="0" width="464" height="424" rx="22" fill="rgba(15,26,22,0.92)" stroke="rgba(184,224,204,0.20)" stroke-width="1.5"/>
+
+    <!-- Panel header -->
+    <text x="28" y="38" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">LIVE ORDER PIPELINE · 400 SCENARIOS</text>
+    <rect x="366" y="18" width="70" height="26" rx="13" fill="rgba(247,188,88,0.16)" stroke="rgba(247,188,88,0.4)" stroke-width="1"/>
+    <text x="401" y="35" text-anchor="middle" fill="#F7BC58" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">SIM</text>
+
+    <!-- Radial Sell-Out Clock miniature -->
+    <g transform="translate(122, 178)">
+      <circle cx="0" cy="0" r="88" fill="none" stroke="rgba(184,224,204,0.12)" stroke-width="1"/>
+      <circle cx="0" cy="0" r="68" fill="none" stroke="rgba(184,224,204,0.12)" stroke-dasharray="3 4" stroke-width="1"/>
+      <circle cx="0" cy="0" r="46" fill="#0B1310" stroke="rgba(74,240,179,0.4)" stroke-width="1.5"/>
+      <!-- Stylized demand/stockout arcs -->
+      <path d="M 0 -76 A 76 76 0 0 1 73 -22" fill="none" stroke="#4AF0B3" stroke-width="12" stroke-linecap="round" opacity="0.88"/>
+      <path d="M 73 20 A 76 76 0 0 1 20 73" fill="none" stroke="#F7BC58" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+      <path d="M 8 75 A 76 76 0 0 1 -74 -12" fill="none" stroke="#FF7666" stroke-width="12" stroke-linecap="round" opacity="0.92"/>
+      <text x="0" y="-10" text-anchor="middle" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">5 PM</text>
+      <text x="0" y="13" text-anchor="middle" fill="#F1F7F4" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700">30%</text>
+      <text x="0" y="28" text-anchor="middle" fill="#AEC2B8" font-family="system-ui, sans-serif" font-size="10">empty risk</text>
+    </g>
+
+    <!-- Right-side mini comparison bars -->
+    <g transform="translate(236, 98)">
+      <text x="0" y="0" fill="#AEC2B8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">1-DAY SHELF LIFE COST</text>
+      <text x="0" y="26" fill="#8EA69B" font-family="system-ui, sans-serif" font-size="12">Basic Rule</text>
+      <rect x="0" y="34" width="194" height="14" rx="7" fill="rgba(144,168,176,0.22)"/>
+      <rect x="0" y="34" width="142" height="14" rx="7" fill="#7C939A"/>
+
+      <text x="0" y="68" fill="#FF7666" font-family="system-ui, sans-serif" font-size="12">Smart (No Limit)</text>
+      <rect x="0" y="76" width="194" height="14" rx="7" fill="rgba(255,118,102,0.16)"/>
+      <rect x="0" y="76" width="194" height="14" rx="7" fill="url(#coralBar)"/>
+
+      <text x="0" y="110" fill="#4AF0B3" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Freshness Limit + Markdown</text>
+      <rect x="0" y="118" width="194" height="14" rx="7" fill="rgba(74,240,179,0.14)"/>
+      <rect x="0" y="118" width="102" height="14" rx="7" fill="url(#mintBar)"/>
+      <text x="110" y="130" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">-25.8%</text>
+    </g>
+
+    <!-- 4-step order logic bar -->
+    <g transform="translate(28, 304)">
+      <text x="0" y="0" fill="#8EA69B" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">4-STEP PLAIN-ENGLISH ORDER MATH</text>
+      <g transform="translate(0, 14)">
+        <rect x="0" y="0" width="90" height="44" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(184,224,204,0.16)"/>
+        <text x="45" y="19" text-anchor="middle" fill="#8EA69B" font-family="system-ui, sans-serif" font-size="10">GOAL</text>
+        <text x="45" y="36" text-anchor="middle" fill="#F1F7F4" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700">9.5</text>
+
+        <text x="103" y="29" text-anchor="middle" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">−</text>
+
+        <rect x="116" y="0" width="90" height="44" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(184,224,204,0.16)"/>
+        <text x="161" y="19" text-anchor="middle" fill="#8EA69B" font-family="system-ui, sans-serif" font-size="10">HAVE</text>
+        <text x="161" y="36" text-anchor="middle" fill="#F1F7F4" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700">3.5</text>
+
+        <text x="219" y="29" text-anchor="middle" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">=</text>
+
+        <rect x="232" y="0" width="84" height="44" rx="10" fill="rgba(247,188,88,0.10)" stroke="rgba(247,188,88,0.34)"/>
+        <text x="274" y="19" text-anchor="middle" fill="#F7BC58" font-family="system-ui, sans-serif" font-size="10">GAP</text>
+        <text x="274" y="36" text-anchor="middle" fill="#F7BC58" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700">6.0</text>
+
+        <text x="328" y="29" text-anchor="middle" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700">→</text>
+
+        <rect x="340" y="0" width="68" height="44" rx="10" fill="rgba(74,240,179,0.18)" stroke="rgba(74,240,179,0.55)"/>
+        <text x="374" y="19" text-anchor="middle" fill="#4AF0B3" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">ORDER</text>
+        <text x="374" y="36" text-anchor="middle" fill="#4AF0B3" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700">4.2</text>
+      </g>
+    </g>
+
+    <!-- FIFO Freshness tray -->
+    <g transform="translate(28, 374)">
+      <rect x="0" y="0" width="130" height="28" rx="8" fill="rgba(74,240,179,0.18)" stroke="rgba(74,240,179,0.45)"/>
+      <text x="65" y="18" text-anchor="middle" fill="#4AF0B3" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Day 1 · Fresh</text>
+      <rect x="139" y="0" width="130" height="28" rx="8" fill="rgba(247,188,88,0.15)" stroke="rgba(247,188,88,0.42)"/>
+      <text x="204" y="18" text-anchor="middle" fill="#F7BC58" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Day 2 · Sell Soon</text>
+      <rect x="278" y="0" width="130" height="28" rx="8" fill="rgba(255,118,102,0.18)" stroke="rgba(255,118,102,0.45)"/>
+      <text x="343" y="18" text-anchor="middle" fill="#FF7666" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Day 3 · Markdown</text>
+    </g>
+  </g>
+</svg>
