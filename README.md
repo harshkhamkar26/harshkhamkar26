@@ -205,6 +205,19 @@ No paper is represented as accepted or published unless that status is confirmed
 **B.Tech Data Science — Universal AI University**  
 Third year · Semester 6 · Expected graduation: 2028
 
+## ALL REPOSITORIES BY TRACK
+
+Browse all public repositories grouped by domain (also filterable via GitHub **Topics**).
+
+| Track | Repositories |
+|---|---|
+| **Applied AI & Agentic Systems** | [`holdright`](https://github.com/harshkhamkar26/holdright) · [`stockout-aware-replenishment`](https://github.com/harshkhamkar26/stockout-aware-replenishment) · [`PL_agent`](https://github.com/harshkhamkar26/PL_agent) · [`SENTINEL-X`](https://github.com/harshkhamkar26/SENTINEL-X) · [`vani_ai_assistant`](https://github.com/harshkhamkar26/vani_ai_assistant) · [`multimodal-deepfake-detection`](https://github.com/harshkhamkar26/multimodal-deepfake-detection) |
+| **Explainable AI & Data Science** | [`Hyperparameter-Optimization-XAI`](https://github.com/harshkhamkar26/Hyperparameter-Optimization-XAI) · [`Student_Performance_XAI`](https://github.com/harshkhamkar26/Student_Performance_XAI) · [`-Data-Analytics-Projects`](https://github.com/harshkhamkar26/-Data-Analytics-Projects) |
+| **Sports Tech & UAI Sports Club** | [`uai-sports-club-platform`](https://github.com/harshkhamkar26/uai-sports-club-platform) · [`sports_club_uai`](https://github.com/harshkhamkar26/sports_club_uai) · [`sports-club-leaderboard`](https://github.com/harshkhamkar26/sports-club-leaderboard) · [`sportsperson-of-the-year-nextjs`](https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs) · [`Sports-Analytics-Research`](https://github.com/harshkhamkar26/Sports-Analytics-Research) |
+| **Web Apps & Products** | [`mitti-mitra`](https://github.com/harshkhamkar26/mitti-mitra) · [`bistro-cafe-management-system`](https://github.com/harshkhamkar26/bistro-cafe-management-system) |
+| **Portfolios & Profile** | [`3dportfoilo`](https://github.com/harshkhamkar26/3dportfoilo) · [`portfolio`](https://github.com/harshkhamkar26/portfolio) · [`harshkhamkar26`](https://github.com/harshkhamkar26/harshkhamkar26) |
+| **Learning & Practice** | [`LeetCode-Solutions`](https://github.com/harshkhamkar26/LeetCode-Solutions) · [`AI-ML-Learning-Journey`](https://github.com/harshkhamkar26/AI-ML-Learning-Journey) |
+
 ## EXPLORE
 
 Not everything here is a static profile.
