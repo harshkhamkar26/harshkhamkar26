@@ -207,7 +207,7 @@ Third year · Semester 6 · Expected graduation: 2028
 
 ## ALL REPOSITORIES BY TRACK
 
-Browse all public repositories grouped by domain (also filterable via GitHub **Topics**).
+Browse all public repositories grouped by domain, or filter directly by topic: [Applied AI](https://github.com/harshkhamkar26?tab=repositories&q=topic%3Aapplied-ai) · [Explainable AI](https://github.com/harshkhamkar26?tab=repositories&q=topic%3Aexplainable-ai) · [Sports Tech](https://github.com/harshkhamkar26?tab=repositories&q=topic%3Asports-tech) · [Web Apps](https://github.com/harshkhamkar26?tab=repositories&q=topic%3Aweb-app).
 
 | Track | Repositories |
 |---|---|
